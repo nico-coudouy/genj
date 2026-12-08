@@ -137,13 +137,18 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px;background:#fff;color:var
 .p .btn{margin-top:auto}
 .p.hot .btn{background:#fff;color:var(--blue)}
 .plans .lbl{margin-top:18px}
-@media(max-width:860px){.pl{grid-template-columns:minmax(0,1fr)}}
+.pl.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.plans h3.sub{font-size:22px;margin-top:44px}
+#once .p{background:transparent;border:1.5px solid var(--line)}
+@media(max-width:860px){.pl,.pl.two{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band plans" id="planes" style="padding-top:0">
   <div class="wrap">
     <h2>Planes mes a mes</h2>
-    <div class="pl" id="plans"></div>
-    <p class="lbl">Contenido de los planes de ejemplo, a ajustar. La pauta en Meta se paga aparte, directo a Meta.</p>
+    <div class="pl two" id="plans"></div>
+    <h3 class="sub">Por única vez</h3>
+    <div class="pl two" id="once"></div>
+    <p class="lbl">Videos de hasta 1 minuto. Para videos más largos, consultanos. La pauta en Meta se paga aparte, directo a Meta.</p>
   </div>
 </section>
 
@@ -258,9 +263,10 @@ const TRABAJOS=[
  {id:'cursos-mercado-rawson',cliente:'Mercado Rawson',tipo:'curso',red:'youtube',url:'https://www.youtube.com/watch?v=KGPVACqKMdw',yt:'KGPVACqKMdw',orden:'2022',cuando:'2021 y 2022',titulo:'Cursos de madera y pintura abstracta',hizo:'Cámara y edición de cursos completos: clasificación y lavado de la madera, y pintura abstracta',m:{},datos:''}
 ];
 const PLANES=[
- {n:'Presencia',k:'',para:'Para el local que hoy casi no publica.',items:['4 reels por mes','8 historias','Grilla y textos de cada posteo','Una jornada de rodaje mensual']},
- {n:'Crecimiento',k:'Recomendado',para:'Para sumar clientes nuevos todos los meses.',items:['8 reels por mes','12 historias','Campaña en Meta (Instagram y Facebook) gestionada','Reporte mensual con vistas, alcance y mensajes']},
- {n:'Full',k:'',para:'Para aperturas, cadenas o negocios con mucho movimiento.',items:['12 reels por mes','Historias diarias','Varias campañas en Meta con pruebas A/B','Fotos de producto y landing o web simple']}
+ {g:'mes',n:'Contenido',k:'',para:'Tu Instagram con contenido nuevo todas las semanas.',items:['4 reels por mes','Grabación profesional en tu local (1080p y 4K)','Edición completa de video y audio','Subtítulos y formatos para cada red']},
+ {g:'mes',n:'Contenido + Meta Ads',k:'Recomendado',para:'Para sumar clientes nuevos todos los meses.',items:['Todo lo del plan Contenido','Estrategia de contenido mensual','Gestión activa de tus redes','Campañas en Meta (Instagram y Facebook)','Reporte mensual de métricas y ajustes']},
+ {g:'una',n:'Video con producción',k:'',para:'Vamos con el equipo, grabamos y te lo entregamos editado.',items:['Grabación profesional (1080p y 4K)','Contenido gastronómico, lifestyle o corporativo','Edición completa de video y audio','Formatos para todas las redes']},
+ {g:'una',n:'Edición de tu material',k:'',para:'Vos grabás, nosotros lo convertimos en contenido listo para publicar.',items:['Reels, Shorts e historias','Motion graphics y subtítulos animados','Mejora y corrección de audio','Optimización para cada red']}
 ];
 const CLIENTES=['Laser3d','Fuji Cafe MDQ','Casa Blanco','Festival de Cine','Florencia Ferraro','Federico Vera'];
 const TIPOS={todos:'Todo',reel:'Reels',ads:'Anuncios',web:'Webs',curso:'Cursos'};
@@ -287,7 +293,9 @@ document.getElementById('big').textContent=num(vt);
 const hero=[...TRABAJOS].filter(t=>t.video).sort(byViews).slice(0,4);
 document.getElementById('reels').innerHTML=hero.map((t,i)=>`<button class="rc" data-id="${esc(t.id)}" aria-label="${esc(t.titulo)}, ${esc(t.cliente)}"><img src="${esc(t.poster)}" alt="">${i===0&&!saveData&&!calm?`<video src="${esc(t.video)}" poster="${esc(t.poster)}" autoplay muted loop playsinline></video>`:''}<span class="chip">${t.m.vistas?`<b>${num(t.m.vistas)}</b>`:`<b style="font-size:15px">${esc(TIPOS[t.tipo])}</b>`}<span>${esc(t.corto||t.cliente)}</span></span></button>`).join('');
 document.getElementById('clients').insertAdjacentHTML('beforeend',CLIENTES.map((c,i)=>(i?'<span class="dot" aria-hidden="true"></span>':'')+`<span>${esc(c)}</span>`).join(''));
-document.getElementById('plans').innerHTML=PLANES.map(p=>`<div class="p${p.k?' hot':''}"><div class="k">${esc(p.k)}</div><h3>${esc(p.n)}</h3><p class="for">${esc(p.para)}</p><ul>${p.items.map(i=>`<li>${esc(i)}</li>`).join('')}</ul><a class="btn ${p.k?'':'dark'}" href="${wa('Hola GENJ, quiero un presupuesto del plan '+p.n)}">Pedir presupuesto</a></div>`).join('');
+const planCard=p=>`<div class="p${p.k?' hot':''}"><div class="k">${esc(p.k)}</div><h3>${esc(p.n)}</h3><p class="for">${esc(p.para)}</p><ul>${p.items.map(i=>`<li>${esc(i)}</li>`).join('')}</ul><a class="btn ${p.k?'':'dark'}" href="${wa('Hola GENJ, quiero un presupuesto de '+p.n)}">Pedir presupuesto</a></div>`;
+document.getElementById('plans').innerHTML=PLANES.filter(p=>p.g==='mes').map(planCard).join('');
+document.getElementById('once').innerHTML=PLANES.filter(p=>p.g==='una').map(planCard).join('');
 
 // Grilla con videos que cargan sólo al verse
 let tipo='todos',L=[];
