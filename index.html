@@ -87,6 +87,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px;background:#fff;color:var
 .clients .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:center;font:500 clamp(17px,1.8vw,22px) Unbounded,sans-serif;letter-spacing:-.02em}
 .clients .dot{width:8px;height:8px;border-radius:50%;background:var(--red);flex:none}
 .clients .lbl{color:#a9a49b;font:400 14px Inter,sans-serif;letter-spacing:0;margin-right:4px}
+@media(max-width:720px){.clients .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;font-size:14px;text-align:center}.clients .lbl{grid-column:1/-1;margin:0 0 14px}.clients .dot{display:none}.clients .c{padding:16px 6px;border-top:1px solid rgba(243,241,236,.16)}.clients .c:nth-child(4n+2){border-right:1px solid rgba(243,241,236,.16)}}
 </style>
 <section class="clients" aria-label="Clientes"><div class="wrap" id="clients"><span class="lbl">Trabajaron con nosotros</span></div></section>
 
@@ -292,7 +293,7 @@ const vt=TRABAJOS.reduce((s,t)=>s+(t.m.vistas||0),0);
 document.getElementById('big').textContent=num(vt);
 const hero=[...TRABAJOS].filter(t=>t.video).sort(byViews).slice(0,4);
 document.getElementById('reels').innerHTML=hero.map((t,i)=>`<button class="rc" data-id="${esc(t.id)}" aria-label="${esc(t.titulo)}, ${esc(t.cliente)}"><img src="${esc(t.poster)}" alt="">${i===0&&!saveData&&!calm?`<video src="${esc(t.video)}" poster="${esc(t.poster)}" autoplay muted loop playsinline></video>`:''}<span class="chip">${t.m.vistas?`<b>${num(t.m.vistas)}</b>`:`<b style="font-size:15px">${esc(TIPOS[t.tipo])}</b>`}<span>${esc(t.corto||t.cliente)}</span></span></button>`).join('');
-document.getElementById('clients').insertAdjacentHTML('beforeend',CLIENTES.map((c,i)=>(i?'<span class="dot" aria-hidden="true"></span>':'')+`<span>${esc(c)}</span>`).join(''));
+document.getElementById('clients').insertAdjacentHTML('beforeend',CLIENTES.map((c,i)=>(i?'<span class="dot" aria-hidden="true"></span>':'')+`<span class="c">${esc(c)}</span>`).join(''));
 const planCard=p=>`<div class="p${p.k?' hot':''}"><div class="k">${esc(p.k)}</div><h3>${esc(p.n)}</h3><p class="for">${esc(p.para)}</p><ul>${p.items.map(i=>`<li>${esc(i)}</li>`).join('')}</ul><a class="btn ${p.k?'':'dark'}" href="${wa('Hola GENJ, quiero un presupuesto de '+p.n)}">Pedir presupuesto</a></div>`;
 document.getElementById('plans').innerHTML=PLANES.filter(p=>p.g==='mes').map(planCard).join('');
 document.getElementById('once').innerHTML=PLANES.filter(p=>p.g==='una').map(planCard).join('');
