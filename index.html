@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GENJ Portfolio</title>
+<meta name="claude:search" content="Portfolio web oscuro de GENJ, un equipo que hace reels para Instagram, publicidad en Meta, webs y cursos para comercios. Muestra los trabajos como tarjetas verticales que se reproducen al verse, con vistas y datos de cada uno, y un visor a pantalla completa para pasar de un reel a otro deslizando como en Instagram. Incluye planes mensuales sin precio, cómo trabajan y contacto por WhatsApp.">
+<meta name="theme-color" content="#0e0d0c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE agencia local seria: el trabajo habla, la interfaz se corre
+   IDEA un visor de reels / sala de edición: fondo negro, videos verticales, números como datos de cámara
+   PICTURE el reel más visto reproduciéndose grande en la portada, con su cifra
+   COLOUR casi negro cálido, blanco hueso, rojo grabación sólo para lo importante
+   TYPE Inter Tight 500-600 grande y apretada para títulos, Inter 400 para texto
+   LAYOUT laptop: texto y cifras a la izquierda, reel a la derecha; teléfono: título, reel, cifras, botones */
+:root{color-scheme:dark;--bg:#0e0d0c;--s1:#171513;--s2:#211e1b;--line:#2c2824;--ink:#f4efea;--soft:#a8a097;--red:#ff4a2e}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:600;letter-spacing:-.03em;line-height:1.04;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.2vw,52px)}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,96px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font:500 16px Inter,sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer;white-space:nowrap}
+.btn.pri{background:var(--red);color:#fff}
+.btn.sec{border-color:var(--line);color:var(--ink);background:transparent}
+.btn svg{width:18px;height:18px}
+.lbl{font-size:14px;color:var(--soft)}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:28px;padding:12px max(5vw,16px);background:rgba(14,13,12,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.logo{display:block;height:22px}
+.logo svg{height:100%;width:auto;display:block}
+nav .links{display:flex;gap:26px;margin-left:auto;align-items:center}
+nav .links a{text-decoration:none;color:var(--soft);font-size:15px}
+nav .links a:hover{color:var(--ink)}
+nav .btn{min-height:40px;padding:0 18px;font-size:15px}
+@media(max-width:720px){nav .links a:not(.btn){display:none}}
+</style>
+<nav>
+  <a class="logo" href="#inicio" aria-label="GENJ, inicio"><svg viewBox="0 -40 5748 1570" aria-hidden="true"><path d="M773 1510Q563 1510 404.5 1417.5Q246 1325 157.5 1153.5Q69 982 69 747Q69 505 161.5 333.5Q254 162 412.0 71.0Q570 -20 767 -20Q893 -20 1002.0 16.5Q1111 53 1196.0 120.5Q1281 188 1334.5 279.5Q1388 371 1403 482H1084Q1069 429 1041.5 387.5Q1014 346 974.0 317.5Q934 289 883.5 273.5Q833 258 772 258Q658 258 571.5 314.5Q485 371 436.5 480.0Q388 589 388 744Q388 899 436.0 1008.0Q484 1117 570.5 1174.5Q657 1232 775 1232Q882 1232 957.5 1193.5Q1033 1155 1073.5 1085.0Q1114 1015 1114 920L1178 930H795V693H1418V881Q1418 1077 1335.0 1218.0Q1252 1359 1106.5 1434.5Q961 1510 773 1510Z M1546.04 1490V0H2550.04V260H1860.04V610H2498.04V865H1860.04V1230H2552.04V1490Z M3938.08 0V1490H3666.08L3019.08 553H3006.08V1490H2692.08V0H2968.08L3611.08 937H3624.08V0Z M4504.12 1510Q4369.12 1510 4256.12 1462.0Q4143.12 1414 4075.12 1317.0Q4007.12 1220 4007.12 1070V1053H4321.12V1070Q4321.12 1129 4344.12 1171.0Q4367.12 1213 4408.12 1235.5Q4449.12 1258 4504.12 1258Q4562.12 1258 4602.62 1233.0Q4643.12 1208 4664.12 1159.5Q4685.12 1111 4685.12 1040V0H4996.12V1040Q4996.12 1183 4936.12 1289.0Q4876.12 1395 4765.62 1452.5Q4655.12 1510 4504.12 1510Z" fill="#f4efea"/><circle cx="5494" cy="253" r="253" fill="#ff4a2e"/></svg></a>
+  <div class="links">
+    <a href="#trabajos">Trabajos</a><a href="#planes">Planes</a><a href="#proceso">Cómo trabajamos</a>
+    <a class="btn pri" href="https://wa.me/5492236896006?text=Hola%20GENJ%2C%20quiero%20info%20para%20mi%20negocio">WhatsApp</a>
+  </div>
+</nav>
+
+<style>
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,80px);align-items:center}
+.hero h1{font-size:clamp(40px,5.8vw,76px);font-weight:600}
+.hero p.sub{font-size:clamp(17px,1.5vw,19px);color:var(--soft);max-width:32em;margin:22px 0 32px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:44px;border-top:1px solid var(--line)}
+.stats div{padding:18px 16px 0 0}
+.stats div+div{padding-left:18px;border-left:1px solid var(--line)}
+.stats b{display:block;font:500 clamp(28px,3.4vw,42px)/1 "Inter Tight",sans-serif;letter-spacing:-.03em;white-space:nowrap}
+.stats small{font-size:14px;color:var(--soft)}
+.hv{position:relative;justify-self:center;width:min(100%,380px);aspect-ratio:9/16;border-radius:24px;overflow:hidden;background:var(--s1);box-shadow:0 0 0 1px var(--line)}
+.hv video,.hv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hv .tag{position:absolute;left:14px;right:14px;bottom:14px;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:16px;background:rgba(14,13,12,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.hv .tag b{font:600 24px/1 "Inter Tight",sans-serif;letter-spacing:-.02em;white-space:nowrap}
+.hv .tag span{font-size:13px;color:var(--soft);line-height:1.3}
+.rec{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--red);animation:blink 1.6s steps(1) infinite}
+@keyframes blink{50%{opacity:.25}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr);gap:22px}.hero .txt{display:contents}.hero h1{order:0}.hero p.sub{order:1;margin:0}.hv{order:2;width:min(100%,340px)}.ctas{order:3}.stats{order:4;margin-top:4px}}
+</style>
+<header class="band hero" id="inicio">
+  <div class="wrap">
+    <div class="txt">
+      <h1>Reels y publicidad que llevan gente a tu local</h1>
+      <p class="sub">Grabamos, editamos y publicamos contenido para Instagram, y manejamos tu publicidad en Meta mes a mes, para que más gente conozca tu negocio y te escriba.</p>
+      <div class="ctas"><a class="btn pri" href="https://wa.me/5492236896006?text=Hola%20GENJ%2C%20quiero%20info%20para%20mi%20negocio">Escribinos por WhatsApp</a><a class="btn sec" href="#trabajos">Ver trabajos</a></div>
+      <div class="stats" id="stats"></div>
+    </div>
+    <div class="hv" id="hv"></div>
+  </div>
+</header>
+
+<style>
+.clients{border-block:1px solid var(--line);padding-block:26px}
+.clients .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:14px 34px}
+.clients .lbl{margin-right:6px}
+.clients span.c{font:500 18px "Inter Tight",sans-serif;letter-spacing:-.01em;color:#d8d0c8;white-space:nowrap}
+</style>
+<section class="clients" aria-label="Clientes">
+  <div class="wrap band" style="padding-block:0" id="clients"><span class="lbl">Trabajaron con nosotros</span></div>
+</section>
+
+<style>
+.thead{display:flex;flex-wrap:wrap;gap:20px;align-items:end;justify-content:space-between;margin-bottom:28px}
+.thead p{margin:12px 0 0;color:var(--soft);max-width:34em}
+.tabs{display:flex;gap:4px;padding:4px;border-radius:999px;background:var(--s1);border:1px solid var(--line)}
+.tab{min-height:40px;padding:0 18px;border-radius:999px;border:0;background:transparent;color:var(--soft);font:500 15px Inter,sans-serif;cursor:pointer}
+.tab[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:14px}
+.w{position:relative;aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:var(--s1);border:0;padding:0;cursor:pointer;color:var(--ink);text-align:left;font:inherit;box-shadow:0 0 0 1px var(--line)}
+.w img,.w video,.w svg.g{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.w video{opacity:0;transition:opacity .4s}
+.w video.on{opacity:1}
+.w::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35) 0,transparent 22%,transparent 50%,rgba(0,0,0,.85) 100%);pointer-events:none}
+.w .bd{position:absolute;top:12px;left:12px;z-index:2;font-size:12px;font-weight:500;padding:4px 10px;border-radius:999px;background:rgba(14,13,12,.6);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.w .ov{position:absolute;left:14px;right:14px;bottom:14px;z-index:2}
+.w .n{font:600 30px/1 "Inter Tight",sans-serif;letter-spacing:-.03em;white-space:nowrap}
+.w .n small{font:400 13px Inter,sans-serif;color:#e6ddd5;margin-left:6px;letter-spacing:0}
+.w h3{font-size:17px;letter-spacing:-.015em;line-height:1.2;margin-top:8px}
+.w .cl{font-size:13px;color:#cfc6bd;margin-top:4px}
+.w:hover{box-shadow:0 0 0 1px var(--soft)}
+@media(min-width:620px){.w.feat{grid-column:span 2;grid-row:span 2}.w.feat .n{font-size:48px}.w.feat h3{font-size:24px}}
+</style>
+<section class="band" id="trabajos">
+  <div class="wrap">
+    <div class="thead">
+      <div><h2>Trabajos</h2><p>Reels, webs y cursos hechos para clientes reales, con sus números. Tocá uno para verlo a pantalla completa.</p></div>
+      <div class="tabs" role="tablist" id="tabs"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<style>
+.plans{background:var(--s1);border-block:1px solid var(--line)}
+.pl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
+.p{border:1px solid var(--line);border-radius:22px;padding:28px;display:flex;flex-direction:column;background:var(--bg)}
+.p.rec2{border-color:var(--red)}
+.p .k{font-size:13px;color:var(--red);min-height:20px}
+.p h3{font-size:30px;margin:6px 0 4px}
+.p .for{color:var(--soft);font-size:15px;margin:0 0 20px}
+.p ul{list-style:none;margin:0 0 28px;padding:0;border-top:1px solid var(--line)}
+.p li{padding:11px 0;border-bottom:1px solid var(--line);font-size:15px}
+.p .btn{margin-top:auto}
+.plans .lbl{margin-top:18px}
+@media(max-width:860px){.pl{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band plans" id="planes">
+  <div class="wrap">
+    <h2>Planes mes a mes</h2>
+    <div class="pl" id="plans"></div>
+    <p class="lbl">Contenido de los planes de ejemplo, a ajustar. La pauta en Meta se paga aparte, directo a Meta.</p>
+  </div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:40px}
+.st{border-top:1px solid var(--line);padding-top:22px}
+.st svg{width:28px;height:28px;color:var(--red)}
+.st h3{font-size:21px;margin:16px 0 8px}
+.st p{margin:0;color:var(--soft);font-size:15px}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="proceso">
+  <div class="wrap">
+    <h2>Cómo trabajamos</h2>
+    <div class="steps">
+      <div class="st"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><h3>Relevamiento</h3><p>Visitamos el local, vemos qué vende más y a quién le queremos llegar.</p></div>
+      <div class="st"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3"/></svg><h3>Rodaje mensual</h3><p>Una jornada de grabación por mes alcanza para todo el contenido.</p></div>
+      <div class="st"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h12M12 6l6 6-6 6"/><path d="M20 4v16"/></svg><h3>Publicación y pauta</h3><p>Publicamos con calendario y movemos los mejores reels con anuncios.</p></div>
+      <div class="st"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><h3>Reporte con números</h3><p>Cada mes ves vistas, alcance, mensajes y cuánto costó cada resultado.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.lema{border-top:1px solid var(--line)}
+.lema h2{font-size:clamp(34px,5.4vw,72px);font-weight:500;max-width:18ch}
+.lema h2 .rec{width:.22em;height:.22em;vertical-align:.55em;margin-left:.12em}
+</style>
+<section class="band lema">
+  <div class="wrap"><h2>Grabamos, editamos, publicamos y medimos. Todo con el mismo equipo.<span class="rec" aria-hidden="true"></span></h2></div>
+</section>
+
+<style>
+.cta{background:var(--red);color:#fff}
+.cta .wrap{display:flex;flex-wrap:wrap;gap:24px 40px;align-items:center;justify-content:space-between}
+.cta p{margin:12px 0 0;font-size:18px;opacity:.92}
+.cta .btn{background:#fff;color:#1a0d09;min-height:56px;padding:0 28px;font-size:17px}
+footer{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between;color:var(--soft);font-size:14px}
+footer .logo{height:18px}
+</style>
+<section class="band cta" id="contacto">
+  <div class="wrap">
+    <div><h2>¿Lo vemos en tu local?</h2><p>Escribinos y coordinamos una visita: WhatsApp 223 689-6006</p></div>
+    <a class="btn" href="https://wa.me/5492236896006?text=Hola%20GENJ%2C%20quiero%20info%20para%20mi%20negocio"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.2z"/></svg>Escribinos por WhatsApp</a>
+  </div>
+</section>
+<footer class="band" style="padding-block:28px"><span class="logo"><svg viewBox="0 -40 5748 1570" aria-hidden="true"><path d="M773 1510Q563 1510 404.5 1417.5Q246 1325 157.5 1153.5Q69 982 69 747Q69 505 161.5 333.5Q254 162 412.0 71.0Q570 -20 767 -20Q893 -20 1002.0 16.5Q1111 53 1196.0 120.5Q1281 188 1334.5 279.5Q1388 371 1403 482H1084Q1069 429 1041.5 387.5Q1014 346 974.0 317.5Q934 289 883.5 273.5Q833 258 772 258Q658 258 571.5 314.5Q485 371 436.5 480.0Q388 589 388 744Q388 899 436.0 1008.0Q484 1117 570.5 1174.5Q657 1232 775 1232Q882 1232 957.5 1193.5Q1033 1155 1073.5 1085.0Q1114 1015 1114 920L1178 930H795V693H1418V881Q1418 1077 1335.0 1218.0Q1252 1359 1106.5 1434.5Q961 1510 773 1510Z M1546.04 1490V0H2550.04V260H1860.04V610H2498.04V865H1860.04V1230H2552.04V1490Z M3938.08 0V1490H3666.08L3019.08 553H3006.08V1490H2692.08V0H2968.08L3611.08 937H3624.08V0Z M4504.12 1510Q4369.12 1510 4256.12 1462.0Q4143.12 1414 4075.12 1317.0Q4007.12 1220 4007.12 1070V1053H4321.12V1070Q4321.12 1129 4344.12 1171.0Q4367.12 1213 4408.12 1235.5Q4449.12 1258 4504.12 1258Q4562.12 1258 4602.62 1233.0Q4643.12 1208 4664.12 1159.5Q4685.12 1111 4685.12 1040V0H4996.12V1040Q4996.12 1183 4936.12 1289.0Q4876.12 1395 4765.62 1452.5Q4655.12 1510 4504.12 1510Z" fill="#f4efea"/><circle cx="5494" cy="253" r="253" fill="#ff4a2e"/></svg></span><span>Mar del Plata · WhatsApp 223 689-6006</span></footer>
+
+<style>
+.vw{position:fixed;inset:0;z-index:50;background:#000;display:none}
+.vw.open{display:block}
+.vs{height:100%;overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain;scrollbar-width:none}
+.vs::-webkit-scrollbar{display:none}
+.sl{position:relative;height:100%;scroll-snap-align:start;scroll-snap-stop:always;display:grid;grid-template-columns:auto minmax(0,380px);justify-content:center;align-items:center;gap:40px;padding:24px}
+.media{position:relative;height:calc(100dvh - 48px);aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:var(--s1)}
+.media video,.media img,.media svg.g{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.info .cl{font-size:14px;color:var(--soft)}
+.info h3{font-size:clamp(24px,2.6vw,32px);margin:8px 0 18px}
+.ms{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.ms div{padding:10px 14px;border-radius:14px;background:var(--s2)}
+.ms b{display:block;font:600 22px/1.1 "Inter Tight",sans-serif;letter-spacing:-.02em;white-space:nowrap}
+.ms small{font-size:12px;color:var(--soft)}
+.info dl{margin:0 0 22px;font-size:15px}
+.info dt{color:var(--soft);font-size:13px;margin-top:12px}
+.info dd{margin:2px 0 0}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.acts .btn{min-height:44px;font-size:15px}
+.vx,.vnav button,.snd{position:fixed;z-index:3;width:48px;height:48px;border-radius:50%;border:0;background:rgba(40,36,33,.8);color:#fff;cursor:pointer;display:grid;place-items:center}
+.vx{top:16px;right:16px}
+.vnav{position:fixed;right:24px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px;z-index:3}
+.vnav button{position:static}
+.snd{left:16px;top:16px}
+.vx svg,.vnav svg,.snd svg{width:22px;height:22px}
+.hint{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);font-size:13px;color:#cfc6bd;background:rgba(40,36,33,.8);padding:6px 14px;border-radius:999px;z-index:3;transition:opacity .4s}
+@media(max-width:860px){
+ .sl{display:block;padding:0}
+ .media{height:100%;width:100%;aspect-ratio:auto;border-radius:0}
+ .info{position:absolute;left:0;right:0;bottom:0;padding:90px 18px calc(18px + env(safe-area-inset-bottom,0px));background:linear-gradient(transparent,rgba(0,0,0,.88) 42%);z-index:2}
+ .info h3{margin-bottom:12px}
+ .info dl{display:none}
+ .ms div{padding:8px 12px}.ms b{font-size:18px}
+ .vnav{display:none}
+ .hint{top:24px;bottom:auto}
+}
+</style>
+<div class="vw" id="vw" role="dialog" aria-modal="true" aria-label="Visor de trabajos">
+  <div class="vs" id="vs"></div>
+  <button class="vx" id="vx" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <button class="snd" id="snd" aria-label="Activar o silenciar el sonido"></button>
+  <div class="vnav"><button id="vup" aria-label="Anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 15 6-6 6 6"/></svg></button><button id="vdn" aria-label="Siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button></div>
+  <div class="hint" id="hint">Deslizá para ver el siguiente</div>
+</div>
+
+<script>
+{
+const WA='5492236896006';
+// ---- DATOS: editar acá. Un objeto por trabajo. ----
+// tipo: reel | ads | web | curso · red: instagram | tiktok | youtube | meta | web
+// video/poster: archivos en media/ · yt: id de YouTube · m: métricas (sólo las que existan)
+const TRABAJOS=[
+ {id:'laser3d-video-producto',video:'media/laser3d-agosto.mp4',poster:'media/laser3d-agosto.jpg',cliente:'Laser3d',tipo:'reel',red:'instagram',url:'https://www.instagram.com/reel/Dbn_PSlRjk6/',orden:'2026-08-04',cuando:'Agosto 2026',titulo:'Video de producto',hizo:'Guion, video de producto, actores, edición de audio y voz en off',m:{vistas:285000},datos:'2026-12-08'},
+ {id:'laser3d-dia-de-la-madre',video:'media/laser3d-septiembre.mp4',poster:'media/laser3d-septiembre.jpg',cliente:'Laser3d',tipo:'reel',red:'instagram',url:'https://www.instagram.com/reel/Dd7LNmrhwVS/',orden:'2026-09-30',cuando:'Septiembre 2026',titulo:'Publicidad para el Día de la Madre',hizo:'Guion, video de producto, actores, edición de audio y voz en off',m:{vistas:10000},datos:'2026-12-08'},
+ {id:'fuji-cafe-review-marzo',video:'media/fuji-marzo.mp4',poster:'media/fuji-marzo.jpg',cliente:'Fuji Cafe MDQ',tipo:'reel',red:'instagram',url:'https://www.instagram.com/reel/DVq3EdyAG4g/',orden:'2026-03-09',cuando:'Marzo 2026',titulo:'Review de la propuesta gastronómica',hizo:'Grabación, producción de audio y voz en off',m:{vistas:18000},datos:'2026-12-08'},
+ {id:'fuji-cafe-review-julio',video:'media/fuji-julio.mp4',poster:'media/fuji-julio.jpg',cliente:'Fuji Cafe MDQ',tipo:'reel',red:'instagram',url:'https://www.instagram.com/reel/DalJ6EkIbrh/',orden:'2026-07-09',cuando:'Julio 2026',titulo:'Review de la propuesta gastronómica',hizo:'Grabación, producción de audio y voz en off',m:{},datos:''},
+ {id:'casa-blanco-lamparas',cliente:'Casa Blanco',tipo:'reel',red:'instagram',url:'https://www.instagram.com/reel/Dgisls1z6jp/',orden:'2026-12-04',cuando:'Diciembre 2026',titulo:'Lámparas portátiles recargables',hizo:'Rodaje, edición y subtítulos del reel',objetivo:'Mostrar los productos del local en uso, explicados por quien los vende',video:'media/casablanco.mp4',poster:'media/casablanco.jpg',m:{},datos:''},
+ {id:'festival-cine-mdp',cliente:'Festival Internacional de Cine de Mar del Plata',corto:'Festival de Cine de Mar del Plata',tipo:'reel',red:'instagram',url:'',orden:'2026-11',cuando:'2024, 2025 y 2026',titulo:'Reels para las redes del festival',hizo:'Edición y animación de reels de feed e historias, en tres ediciones seguidas',objetivo:'Difundir la programación y las actividades del festival en Instagram',video:'media/festival.mp4',poster:'media/festival.jpg',m:{},datos:''},
+ {id:'chalet-camet-norte',cliente:'Florencia Ferraro Propiedades',corto:'Florencia Ferraro',tipo:'reel',red:'instagram',url:'',orden:'',cuando:'',titulo:'Chalet de 3 ambientes en Camet Norte',hizo:'Tomas con drone, interiores y edición en formato vertical',video:'media/camet-norte.mp4',poster:'media/camet-norte.jpg',m:{},datos:''},
+ {id:'florencia-ferraro-web',poster:'media/ferraro-web.jpg',cliente:'Florencia Ferraro Propiedades',corto:'Florencia Ferraro',tipo:'web',red:'web',url:'https://www.florenciaferraro.com.ar',orden:'2026',cuando:'2026',titulo:'Web inmobiliaria con catálogo propio',hizo:'Diseño y desarrollo completo. La inmobiliaria carga y actualiza sus propiedades sola',objetivo:'Tener un catálogo propio para compartir, sin depender solo de los portales',m:{propiedades:'5 a 10'},datos:''},
+ {id:'tric-web',cliente:'TriC Soluciones Integrales',tipo:'web',red:'web',url:'https://tric-ten.vercel.app',orden:'2026',cuando:'2026',titulo:'Web de servicios con contacto por WhatsApp',hizo:'Diseño y desarrollo de la web',objetivo:'Que los clientes pidan presupuesto directo por WhatsApp',m:{},datos:''},
+ {id:'curso-bordado-pedreria',cliente:'Valito González',tipo:'curso',red:'youtube',url:'https://www.youtube.com/watch?v=g85r3OG2FLw',yt:'g85r3OG2FLw',orden:'2022',cuando:'2022',titulo:'Curso online de bordado en pedrería',hizo:'Dirección, cámara y edición del curso completo',m:{},datos:''},
+ {id:'cursos-mercado-rawson',cliente:'Mercado Rawson',tipo:'curso',red:'youtube',url:'https://www.youtube.com/watch?v=KGPVACqKMdw',yt:'KGPVACqKMdw',orden:'2022',cuando:'2021 y 2022',titulo:'Cursos de madera y pintura abstracta',hizo:'Cámara y edición de cursos completos: clasificación y lavado de la madera, y pintura abstracta',m:{},datos:''}
+];
+const PLANES=[
+ {n:'Presencia',k:'',para:'Para el local que hoy casi no publica.',items:['4 reels por mes','8 historias','Grilla y textos de cada posteo','Una jornada de rodaje mensual']},
+ {n:'Crecimiento',k:'Recomendado',para:'Para sumar clientes nuevos todos los meses.',items:['8 reels por mes','12 historias','Campaña en Meta (Instagram y Facebook) gestionada','Reporte mensual con vistas, alcance y mensajes']},
+ {n:'Full',k:'',para:'Para aperturas, cadenas o negocios con mucho movimiento.',items:['12 reels por mes','Historias diarias','Varias campañas en Meta con pruebas A/B','Fotos de producto y landing o web simple']}
+];
+const TIPOS={todos:'Todo',reel:'Reels',ads:'Anuncios',web:'Webs',curso:'Cursos'};
+const RED={instagram:'Instagram',tiktok:'TikTok',youtube:'YouTube',meta:'Meta Ads',web:'Web',curso:'Curso'};
+const ML={vistas:'vistas',likes:'me gusta',compartidos:'compartidos',comentarios:'comentarios',guardados:'guardados',alcance:'personas alcanzadas',mensajes:'mensajes',costo:'costo por mensaje',inversion:'inversión',visitas:'visitas por mes',pedidos:'pedidos por WhatsApp',alumnos:'alumnos',propiedades:'propiedades nuevas por mes'};
+const GLY={reel:'<rect x="70" y="80" width="60" height="96" rx="10" fill="none" stroke="#f4efea" stroke-width="5"/><path d="M93 114v28l22-14z" fill="#ff4a2e"/>',
+ web:'<rect x="40" y="96" width="120" height="84" rx="8" fill="none" stroke="#f4efea" stroke-width="5"/><path d="M40 114h120" stroke="#f4efea" stroke-width="5"/><rect x="54" y="128" width="44" height="38" rx="4" fill="#ff4a2e"/><path d="M110 132h36M110 146h26" stroke="#a8a097" stroke-width="6" stroke-linecap="round"/>',
+ curso:'<rect x="44" y="96" width="112" height="72" rx="8" fill="none" stroke="#f4efea" stroke-width="5"/><path d="M92 118v28l24-14z" fill="#ff4a2e"/><path d="M70 186h60" stroke="#a8a097" stroke-width="6" stroke-linecap="round"/>',
+ ads:'<circle cx="100" cy="130" r="44" fill="none" stroke="#f4efea" stroke-width="5"/><circle cx="100" cy="130" r="16" fill="#ff4a2e"/>'};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const num=n=>n>=1e6?(n/1e6).toLocaleString('es-AR',{maximumFractionDigits:1})+' M':n>=1000?(n/1000).toLocaleString('es-AR',{maximumFractionDigits:1})+' mil':String(n);
+const fmt=v=>typeof v==='number'?num(v):esc(v);
+const wa=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+const main=t=>t.m.vistas!=null?['vistas',t.m.vistas]:t.m.alcance!=null?['alcance',t.m.alcance]:t.m.visitas!=null?['visitas',t.m.visitas]:[null,0];
+const art=t=>`<svg class="g" viewBox="0 0 200 260" preserveAspectRatio="xMidYMid slice"><rect width="200" height="260" fill="#1c1916"/><circle cx="180" cy="20" r="90" fill="#ff4a2e" opacity=".08"/>${GLY[t.tipo]||GLY.curso}</svg>`;
+const cover=t=>t.poster?`<img src="${esc(t.poster)}" alt="" loading="lazy">`:art(t)+(t.yt?`<img src="https://i.ytimg.com/vi/${esc(t.yt)}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">`:'');
+const saveData=!!(navigator.connection&&navigator.connection.saveData);
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// Portada
+const vt=TRABAJOS.reduce((s,t)=>s+(t.m.vistas||0),0);
+const clientes=[...new Set(TRABAJOS.map(t=>t.cliente))];
+document.getElementById('stats').innerHTML=[[num(vt),'vistas en reels'],[TRABAJOS.length,'trabajos'],[clientes.length,'clientes']].map(([b,s])=>`<div><b>${b}</b><small>${s}</small></div>`).join('');
+const top=[...TRABAJOS].filter(t=>t.video).sort((a,b)=>main(b)[1]-main(a)[1])[0];
+if(top)document.getElementById('hv').innerHTML=`<img src="${esc(top.poster)}" alt=""><video src="${esc(top.video)}" poster="${esc(top.poster)}" ${saveData||calm?'':'autoplay'} muted loop playsinline preload="${saveData?'none':'auto'}"></video><div class="tag"><span class="rec"></span><div><b>${num(top.m.vistas||0)} vistas</b><br><span>${esc(top.cliente)} · ${esc(top.titulo)}</span></div></div>`;
+document.getElementById('clients').insertAdjacentHTML('beforeend',['Laser3d','Fuji Cafe MDQ','Casa Blanco','Festival de Cine de Mar del Plata','Florencia Ferraro Propiedades','TriC'].filter(c=>TRABAJOS.some(t=>t.cliente.startsWith(c))).map(c=>`<span class="c">${esc(c)}</span>`).join(''));
+document.getElementById('plans').innerHTML=PLANES.map(p=>`<div class="p${p.k?' rec2':''}"><div class="k">${esc(p.k)}</div><h3>${esc(p.n)}</h3><p class="for">${esc(p.para)}</p><ul>${p.items.map(i=>`<li>${esc(i)}</li>`).join('')}</ul><a class="btn ${p.k?'pri':'sec'}" href="${wa('Hola GENJ, quiero un presupuesto del plan '+p.n)}">Pedir presupuesto</a></div>`).join('');
+
+// Grilla con videos que cargan sólo al verse
+let tipo='todos',L=[];
+try{const t=localStorage.getItem('genj-tab');if(TIPOS[t])tipo=t}catch(e){}
+const grid=document.getElementById('grid'),tabs=document.getElementById('tabs');
+const cardIO=new IntersectionObserver(es=>{for(const e of es){const c=e.target,t=TRABAJOS.find(x=>x.id===c.dataset.id);if(!t||!t.video||saveData||calm)continue;let v=c.querySelector('video');
+  if(e.isIntersecting){if(!v){v=document.createElement('video');v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute('playsinline','');v.preload='none';v.src=t.video;v.addEventListener('playing',()=>v.classList.add('on'),{once:true});c.insertBefore(v,c.querySelector('.bd'))}v.play().catch(()=>{})}else if(v)v.pause()}},{threshold:.6});
+function render(){
+  const usados=['todos',...new Set(TRABAJOS.map(t=>t.tipo))];if(!usados.includes(tipo))tipo='todos';
+  tabs.innerHTML=usados.map(k=>`<button class="tab" role="tab" data-v="${k}" aria-selected="${tipo===k}">${TIPOS[k]}</button>`).join('');
+  L=TRABAJOS.filter(t=>tipo==='todos'||t.tipo===tipo).sort((a,b)=>main(b)[1]-main(a)[1]);
+  cardIO.disconnect();
+  grid.innerHTML=L.map((t,i)=>{const[mk,mv]=main(t);return `<button class="w${i===0&&mv?' feat':''}" data-id="${esc(t.id)}" aria-label="${esc(t.titulo)}, ${esc(t.cliente)}">${cover(t)}<span class="bd">${RED[t.red]||''}</span><div class="ov">${mk?`<div class="n">${fmt(mv)}<small>${ML[mk]}</small></div>`:''}<h3>${esc(t.titulo)}</h3><div class="cl">${esc(t.cliente)}${t.cuando?' · '+esc(t.cuando):''}</div></div></button>`}).join('');
+  grid.querySelectorAll('.w').forEach(c=>cardIO.observe(c));
+  try{localStorage.setItem('genj-tab',tipo)}catch(e){}
+}
+tabs.addEventListener('click',e=>{const b=e.target.closest('.tab');if(b){tipo=b.dataset.v;render()}});
+
+// Visor a pantalla completa, deslizable como Reels
+const vw=document.getElementById('vw'),vs=document.getElementById('vs'),snd=document.getElementById('snd'),hint=document.getElementById('hint');
+let sound=true,cur=-1;
+const ICON_ON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg>',ICON_OFF='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="m17 9 5 6M22 9l-5 6"/></svg>';
+const setSnd=()=>{snd.innerHTML=sound?ICON_ON:ICON_OFF;vs.querySelectorAll('video').forEach(v=>v.muted=!sound)};
+function slide(t){
+  const ms=Object.entries(t.m);
+  const ver=t.url?(t.red==='web'?'Abrir la web':'Ver en '+RED[t.red]):'';
+  return `<section class="sl" data-id="${esc(t.id)}"><div class="media">${cover(t)}</div><div class="info"><div class="cl">${esc(t.cliente)}${t.cuando?' · '+esc(t.cuando):''}</div><h3>${esc(t.titulo)}</h3>${ms.length?`<div class="ms">${ms.map(([k,v])=>`<div><b>${fmt(v)}</b><small>${ML[k]||k}</small></div>`).join('')}</div>`:''}<dl>${t.objetivo?`<dt>Objetivo</dt><dd>${esc(t.objetivo)}</dd>`:''}<dt>Qué hicimos</dt><dd>${esc(t.hizo)}</dd></dl><div class="acts">${ver?`<a class="btn pri" href="${esc(t.url)}">${ver}</a>`:''}<button class="btn sec cp">Copiar link</button></div></div></section>`;
+}
+const slideIO=new IntersectionObserver(es=>{for(const e of es){const s=e.target,t=TRABAJOS.find(x=>x.id===s.dataset.id);let v=s.querySelector('video');
+  if(e.isIntersecting){cur=[...vs.children].indexOf(s);history.replaceState(null,'','#t-'+t.id);
+    if(t.video){if(!v){v=document.createElement('video');v.loop=true;v.playsInline=true;v.setAttribute('playsinline','');v.poster=t.poster||'';v.src=t.video;s.querySelector('.media').appendChild(v);v.addEventListener('click',()=>v.paused?v.play():v.pause())}
+      v.muted=!sound;v.play().catch(()=>{v.muted=true;sound=false;setSnd();v.play().catch(()=>{})})}
+    snd.style.display=t.video?'grid':'none'}
+  else if(v){v.pause()}}},{root:vs,threshold:.6});
+function openV(id){
+  slideIO.disconnect();vs.innerHTML=L.map(slide).join('');
+  const i=Math.max(0,L.findIndex(t=>t.id===id));
+  vw.classList.add('open');document.body.style.overflow='hidden';setSnd();
+  vs.children[i].scrollIntoView({behavior:'instant',block:'start'});
+  [...vs.children].forEach(s=>slideIO.observe(s));
+  hint.style.opacity=L.length>1?1:0;setTimeout(()=>hint.style.opacity=0,2600);
+  document.getElementById('vx').focus();
+}
+function closeV(){vw.classList.remove('open');document.body.style.overflow='';slideIO.disconnect();vs.querySelectorAll('video').forEach(v=>{v.pause();v.removeAttribute('src');v.load()});vs.innerHTML='';history.replaceState(null,'',location.pathname+location.search)}
+const go=d=>{const s=vs.children[cur+d];if(s)s.scrollIntoView({behavior:'smooth',block:'start'})};
+grid.addEventListener('click',e=>{const c=e.target.closest('.w');if(c)openV(c.dataset.id)});
+document.getElementById('vx').onclick=closeV;
+document.getElementById('vup').onclick=()=>go(-1);
+document.getElementById('vdn').onclick=()=>go(1);
+snd.onclick=()=>{sound=!sound;setSnd();const v=vs.children[cur]?.querySelector('video');if(v&&v.paused)v.play().catch(()=>{})};
+vs.addEventListener('click',async e=>{const b=e.target.closest('.cp');if(!b)return;const u=location.href.split('#')[0]+'#t-'+b.closest('.sl').dataset.id;try{await navigator.clipboard.writeText(u);b.textContent='Link copiado'}catch(err){b.textContent=u}});
+document.addEventListener('keydown',e=>{if(!vw.classList.contains('open'))return;if(e.key==='Escape')closeV();if(e.key==='ArrowDown'||e.key==='ArrowRight'){e.preventDefault();go(1)}if(e.key==='ArrowUp'||e.key==='ArrowLeft'){e.preventDefault();go(-1)}});
+render();
+if(location.hash.startsWith('#t-')){const id=location.hash.slice(3);if(TRABAJOS.some(t=>t.id===id)){tipo='todos';render();openV(id)}}
+}
+</script>
+</body>
+</html>
