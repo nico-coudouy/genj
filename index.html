@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GENJ Portfolio</title>
-<meta name="claude:search" content="Portfolio web de GENJ, un equipo que hace reels para Instagram, publicidad en Meta, webs y cursos para comercios. Arranca con un bloque azul eléctrico y la cifra de vistas gigante, reels verticales superpuestos con sus números, una franja negra de clientes, la grilla de trabajos con visor a pantalla completa deslizable como Instagram, planes mensuales sin precio y contacto por WhatsApp.">
+<meta name="claude:search" content="Portfolio web de GENJ, un equipo que hace reels y contenido para Instagram, webs y cursos para comercios. Arranca con un bloque azul eléctrico y la cifra de vistas gigante, reels verticales superpuestos con sus números, una franja negra de clientes, la grilla de trabajos con visor a pantalla completa deslizable como Instagram, planes mensuales sin precio y contacto por WhatsApp.">
 <meta name="theme-color" content="#2233ff">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -77,7 +77,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px;background:#fff;color:var
   <div class="wrap">
     <div class="ey">Vistas que generamos con reels propios</div><h1 id="big"></h1>
     <div class="low">
-      <p>Reels, contenido para Instagram y publicidad en Meta, todos los meses, para que más gente conozca tu negocio y te escriba.</p>
+      <p>Reels y contenido para Instagram, todos los meses, para que más gente conozca tu negocio y te escriba.</p>
       <div class="row"><a class="btn dark" href="https://wa.me/5492236896006?text=Hola%20GENJ%2C%20quiero%20info%20para%20mi%20negocio">Pedí tu presupuesto</a><a class="btn ghost" href="#trabajos">Ver trabajos</a></div>
     </div>
   </div>
@@ -140,6 +140,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px;background:#fff;color:var
 .p{background:var(--card);border-radius:24px;padding:28px;display:flex;flex-direction:column}
 .p.hot{background:var(--blue);color:#fff}
 .p .k{font-size:13px;font-weight:600;min-height:20px;color:var(--blue)}
+.p .k::after{content:''}
 .p.hot .k{color:#fff}
 .p h3{font-size:30px;margin:6px 0 6px}
 .p .for{color:var(--soft);font-size:15px;margin:0 0 20px}
@@ -158,11 +159,9 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px;background:#fff;color:var
 </style>
 <section class="band plans" id="planes" style="padding-top:0">
   <div class="wrap">
-    <h2>Planes mes a mes</h2>
-    <div class="pl two" id="plans"></div>
-    <h3 class="sub">Por única vez</h3>
-    <div class="pl two" id="once"></div>
-    <p class="lbl">Videos de hasta 1 minuto. Para videos más largos, consultanos. La pauta en Meta se paga aparte, directo a Meta.</p>
+    <h2>Planes y servicios</h2>
+    <div class="pl" id="plans"></div>
+    <p class="lbl">Videos de hasta 1 minuto. Para videos más largos, consultanos.</p>
   </div>
 </section>
 
@@ -183,8 +182,8 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px;background:#fff;color:var
     <div class="steps">
       <div class="st"><div class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></div><h3>Relevamiento</h3><p>Visitamos el local, vemos qué vende más y a quién le queremos llegar.</p></div>
       <div class="st"><div class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3"/></svg></div><h3>Rodaje mensual</h3><p>Una jornada de grabación por mes alcanza para todo el contenido.</p></div>
-      <div class="st"><div class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h12M12 6l6 6-6 6"/><path d="M20 4v16"/></svg></div><h3>Publicación y pauta</h3><p>Publicamos con calendario y movemos los mejores reels con anuncios.</p></div>
-      <div class="st"><div class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Reporte con números</h3><p>Cada mes ves vistas, alcance, mensajes y cuánto costó cada resultado.</p></div>
+      <div class="st"><div class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h12M12 6l6 6-6 6"/><path d="M20 4v16"/></svg></div><h3>Publicación</h3><p>Publicamos con un calendario para que tu cuenta esté siempre activa.</p></div>
+      <div class="st"><div class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Reporte con números</h3><p>Cada mes ves cuántas vistas, me gusta y mensajes generó tu contenido.</p></div>
     </div>
   </div>
 </section>
@@ -309,7 +308,7 @@ const TRABAJOS=[
 ];
 const PLANES=[
  {g:'mes',n:'Contenido',k:'',para:'Tu Instagram con contenido nuevo todas las semanas.',items:['4 reels por mes','Grabación profesional en tu local (1080p y 4K)','Edición completa de video y audio','Subtítulos y formatos para cada red']},
- {g:'mes',n:'Contenido + Meta Ads',k:'Recomendado',para:'Para sumar clientes nuevos todos los meses.',items:['Todo lo del plan Contenido','Estrategia de contenido mensual','Gestión activa de tus redes','Campañas en Meta (Instagram y Facebook)','Reporte mensual de métricas y ajustes']},
+ {g:'mes',oculto:true,n:'Contenido + Meta Ads',k:'Recomendado',para:'Para sumar clientes nuevos todos los meses.',items:['Todo lo del plan Contenido','Estrategia de contenido mensual','Gestión activa de tus redes','Campañas en Meta (Instagram y Facebook)','Reporte mensual de métricas y ajustes']},
  {g:'una',n:'Video con producción',k:'',para:'Vamos con el equipo, grabamos y te lo entregamos editado.',items:['Grabación profesional (1080p y 4K)','Contenido gastronómico, lifestyle o corporativo','Edición completa de video y audio','Formatos para todas las redes']},
  {g:'una',n:'Edición de tu material',k:'',para:'Vos grabás, nosotros lo convertimos en contenido listo para publicar.',items:['Reels, Shorts e historias','Motion graphics y subtítulos animados','Mejora y corrección de audio','Optimización para cada red']}
 ];
@@ -341,9 +340,8 @@ document.getElementById('big').textContent=vt>=1000?Math.round(vt/1000).toLocale
 const hero=[...TRABAJOS].filter(t=>t.video).sort(byViews).slice(0,4);
 document.getElementById('reels').innerHTML=hero.map((t,i)=>`<button class="rc" data-id="${esc(t.id)}" aria-label="${esc(t.titulo)}, ${esc(t.cliente)}"><img src="${esc(t.poster)}" alt="">${i===0&&!saveData&&!calm?`<video src="${esc(t.video)}" poster="${esc(t.poster)}" autoplay muted loop playsinline></video>`:''}<span class="chip">${t.m.vistas?`<b>${num(t.m.vistas)}</b>`:`<b style="font-size:15px">${esc(TIPOS[t.tipo])}</b>`}<span>${esc(t.corto||t.cliente)}</span></span></button>`).join('');
 document.getElementById('clients').insertAdjacentHTML('beforeend',CLIENTES.map(c=>`<span class="c">${c.logo?`<img src="media/logos/${esc(c.logo)}.png" alt="${esc(c.n)}" style="--h:${c.h}px" loading="lazy">`:esc(c.n)}</span>`).join(''));
-const planCard=p=>`<div class="p${p.k?' hot':''}"><div class="k">${esc(p.k)}</div><h3>${esc(p.n)}</h3><p class="for">${esc(p.para)}</p><ul>${p.items.map(i=>`<li>${esc(i)}</li>`).join('')}</ul><a class="btn ${p.k?'':'dark'}" href="${wa('Hola GENJ, quiero un presupuesto de '+p.n)}">Pedir presupuesto</a></div>`;
-document.getElementById('plans').innerHTML=PLANES.filter(p=>p.g==='mes').map(planCard).join('');
-document.getElementById('once').innerHTML=PLANES.filter(p=>p.g==='una').map(planCard).join('');
+const planCard=p=>`<div class="p${p.g==='mes'?' hot':''}"><div class="k">${p.g==='mes'?'Mes a mes':'Por única vez'}</div><h3>${esc(p.n)}</h3><p class="for">${esc(p.para)}</p><ul>${p.items.map(i=>`<li>${esc(i)}</li>`).join('')}</ul><a class="btn ${p.g==='mes'?'':'dark'}" href="${wa('Hola GENJ, quiero un presupuesto de '+p.n)}">Pedir presupuesto</a></div>`;
+document.getElementById('plans').innerHTML=PLANES.filter(p=>!p.oculto).map(planCard).join('');
 
 // Filas por categoría, con videos que cargan sólo al verse
 const grid=document.getElementById('grid');
