@@ -59,11 +59,11 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px;background:#fff;color:var
 .hero .wrap{display:block}
 .hero .low{display:flex;flex-wrap:wrap;gap:20px 48px;align-items:flex-end;justify-content:space-between;margin-top:clamp(20px,3vw,36px)}
 .hero .low p{max-width:34em}
-.hero .ey{font-size:16px;font-weight:500;opacity:.85;margin-bottom:14px}
-.hero h1{font-size:clamp(56px,14.5vw,196px);line-height:.88;letter-spacing:-.055em;white-space:nowrap}
+.hero h1{font-size:clamp(40px,6.6vw,96px);line-height:.98;letter-spacing:-.045em;max-width:13ch}
 .hero p{margin:0;font-size:clamp(17px,1.6vw,20px);line-height:1.5}
 .hero .row{display:flex;flex-wrap:wrap;gap:10px}
 .hero .btn.ghost{border-color:rgba(255,255,255,.6);color:#fff}
+@media(max-width:480px){.hero .row{flex-wrap:nowrap}.hero .row .btn{padding:0 16px;font-size:15px;min-height:46px}}
 .reels{max-width:1240px;margin:clamp(-170px,-14vw,-120px) auto 0;padding:0 max(5vw,16px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;position:relative;z-index:2}
 .rc{position:relative;aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:#111;border:0;padding:0;cursor:pointer;box-shadow:0 18px 40px -18px rgba(17,17,17,.55)}
 .rc img,.rc video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -75,9 +75,9 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px;background:#fff;color:var
 </style>
 <header class="hero" id="inicio">
   <div class="wrap">
-    <div class="ey">Vistas que generamos con reels propios</div><h1 id="big"></h1>
+    <h1>Reels para tu negocio, todos los meses.</h1>
     <div class="low">
-      <p>Reels y contenido para Instagram, todos los meses, para que más gente conozca tu negocio y te escriba.</p>
+      <p>Grabamos, editamos y publicamos el contenido de tu Instagram para que más gente conozca tu negocio y te escriba.</p>
       <div class="row"><a class="btn dark" href="https://wa.me/5492236896006?text=Hola%20GENJ%2C%20quiero%20info%20para%20mi%20negocio">Pedí tu presupuesto</a><a class="btn ghost" href="#trabajos">Ver trabajos</a></div>
     </div>
   </div>
@@ -99,6 +99,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px;background:#fff;color:var
 <style>
 .thead{display:flex;flex-wrap:wrap;gap:20px;align-items:end;justify-content:space-between;margin-bottom:28px}
 .thead p{margin:12px 0 0;color:var(--soft);max-width:34em}
+.thead .tot{font:600 clamp(16px,1.6vw,20px)/1.2 Unbounded,sans-serif;letter-spacing:-.02em;color:var(--blue);margin-top:10px}
 .tabs{display:flex;gap:4px;padding:4px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
 .tab{min-height:42px;padding:0 18px;border-radius:999px;border:0;background:transparent;color:var(--soft);font:600 15px Inter,sans-serif;cursor:pointer}
 .tab[aria-selected=true]{background:var(--blue);color:#fff}
@@ -129,7 +130,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px;background:#fff;color:var
 <section class="band" id="trabajos">
   <div class="wrap">
     <div class="thead">
-      <div><h2>Trabajos</h2><p>Hechos para clientes reales, con sus números. Deslizá cada fila para ver más y tocá uno para verlo a pantalla completa.</p></div>
+      <div><h2>Trabajos</h2><div class="tot" id="tot"></div><p>Hechos para clientes reales, con sus números. Deslizá cada fila para ver más y tocá uno para verlo a pantalla completa.</p></div>
     </div>
     <div id="grid"></div>
   </div>
@@ -336,7 +337,7 @@ const byViews=(a,b)=>main(b)[1]-main(a)[1];
 
 // Portada: cifra gigante y reels superpuestos
 const vt=TRABAJOS.reduce((s,t)=>s+(t.m.vistas||0),0);
-document.getElementById('big').textContent=vt>=1000?Math.round(vt/1000).toLocaleString('es-AR')+' mil':String(vt);
+document.getElementById('tot').textContent=`${vt>=1000?Math.round(vt/1000).toLocaleString('es-AR')+' mil':vt} vistas en ${TRABAJOS.length} trabajos`;
 const hero=[...TRABAJOS].filter(t=>t.video).sort(byViews).slice(0,4);
 document.getElementById('reels').innerHTML=hero.map((t,i)=>`<button class="rc" data-id="${esc(t.id)}" aria-label="${esc(t.titulo)}, ${esc(t.cliente)}"><img src="${esc(t.poster)}" alt="">${i===0&&!saveData&&!calm?`<video src="${esc(t.video)}" poster="${esc(t.poster)}" autoplay muted loop playsinline></video>`:''}<span class="chip">${t.m.vistas?`<b>${num(t.m.vistas)}</b>`:`<b style="font-size:15px">${esc(TIPOS[t.tipo])}</b>`}<span>${esc(t.corto||t.cliente)}</span></span></button>`).join('');
 document.getElementById('clients').insertAdjacentHTML('beforeend',CLIENTES.map(c=>`<span class="c">${c.logo?`<img src="media/logos/${esc(c.logo)}.png" alt="${esc(c.n)}" style="--h:${c.h}px" loading="lazy">`:esc(c.n)}</span>`).join(''));
