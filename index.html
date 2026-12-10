@@ -387,7 +387,7 @@ const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const byViews=(a,b)=>main(b)[1]-main(a)[1];
 // Portada: el reel del celular se carga y reproduce solo mientras se ve
 const hv=document.getElementById('heroVid');
-if(hv&&!saveData&&!calm){new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting){if(!hv.src)hv.src='media/hero-reel.mp4';hv.play().catch(()=>{})}else hv.pause()}},{threshold:.3}).observe(hv)}else if(hv)hv.remove();
+if(hv&&!saveData){hv.muted=true;const go=()=>{if(!hv.src)hv.src='media/hero-reel.mp4';hv.play().catch(()=>addEventListener('pointerdown',()=>hv.play().catch(()=>{}),{once:true}))};new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting)go();else hv.pause()}},{threshold:.3}).observe(hv)}else if(hv)hv.remove();
 // Portada: conversación de ejemplo que se repite mientras se ve
 const CHAT=[[0,'¡Hola! Vi el reel del chocolate con malvaviscos'],[0,'¿Tienen mesa para 4 el sábado?'],[1,'¡Hola! Sí, ¿a qué hora los esperamos?'],[0,'A las 18'],[1,'Listo, quedan reservados. ¡Los esperamos!'],[0,'Genial, gracias']];
 const hc=document.getElementById('heroChat');
