@@ -4,23 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GENJ Portfolio</title>
-<meta name="claude:search" content="Portfolio web de GENJ, un equipo que hace reels y contenido para Instagram, webs y cursos para comercios. Arranca con un bloque azul eléctrico y la cifra de vistas gigante, reels verticales superpuestos con sus números, una franja negra de clientes, la grilla de trabajos con visor a pantalla completa deslizable como Instagram, planes mensuales sin precio y contacto por WhatsApp.">
-<meta name="theme-color" content="#2233ff">
+<meta name="claude:search" content="Portfolio web de GENJ, un equipo que hace reels y contenido para Instagram, webs y cursos para comercios. Arranca con el título De tu local al feed y una ilustración animada del local, el reel y los mensajes por WhatsApp; después una franja azul con los reels más vistos superpuestos, una franja negra de clientes, la grilla de trabajos con visor a pantalla completa deslizable como Instagram, planes mensuales sin precio y contacto por WhatsApp.">
+<meta name="theme-color" content="#f3f1ec">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE agencia joven y segura: el número manda, la interfaz acompaña
-   IDEA un afiche de agencia: bloque de color, cifra gigante, reels pegados encima como stickers
-   PICTURE "313 mil" enorme sobre azul y los reels más vistos superpuestos al borde del bloque
+/* VOICE agencia joven y segura, cercana, sin vueltas
+   IDEA del local al feed: portada clara con el recorrido local → reel → mensajes; franja azul con reels pegados encima
+   PICTURE la foto del local, el celular con el reel y el chat de WhatsApp, unidos por líneas punteadas
    COLOUR azul eléctrico #2233ff dominante, crema #f3f1ec de fondo, negro, rojo grabación sólo en el punto del logo
-   TYPE Unbounded 600 para cifras y títulos, Inter para texto
-   LAYOUT laptop: cifra a la izquierda, texto y botón a la derecha, reels en fila abajo; teléfono: cifra, texto, botón, reels en carrusel */
+   TYPE Space Grotesk 700 para cifras y títulos, Inter para texto
+   LAYOUT laptop: título y botones a la izquierda, ilustración a la derecha, reels en fila abajo; teléfono: título, texto, ilustración, botones, reels en carrusel */
 :root{color-scheme:light;--bg:#f3f1ec;--ink:#111;--soft:#5d5a55;--line:#dcd8cf;--blue:#2233ff;--red:#ff4a2e;--card:#fff}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:76px;background:var(--bg)}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:Unbounded,Inter,sans-serif;font-weight:600;letter-spacing:-.035em;line-height:1.02;margin:0;text-wrap:balance}
-h2{font-size:clamp(30px,4vw,48px)}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;letter-spacing:-.035em;line-height:1.02;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,4.6vw,56px)}
 a{color:inherit}
 .band{padding-block:clamp(44px,6vw,96px);padding-inline:max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
@@ -37,17 +37,21 @@ a{color:inherit}
 <body>
 
 <style>
-nav{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:28px;padding:14px max(5vw,16px);background:var(--blue);color:#fff}
+nav{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:28px;padding:16px max(5vw,16px);background:rgba(243,241,236,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:var(--ink);border-bottom:1px solid transparent;transition:border-color .2s}
+nav.sc{border-bottom-color:var(--line)}
+nav .tag{font-size:14px;color:var(--soft)}
+@media(max-width:1000px){nav .tag{display:none}}
 .logo{display:block;height:22px}
 .logo svg{height:100%;width:auto;display:block}
 nav .links{display:flex;gap:26px;margin-left:auto;align-items:center}
-nav .links a{text-decoration:none;font-size:15px;font-weight:500;opacity:.9}
+nav .links a{text-decoration:none;font-size:15px;font-weight:500;opacity:.85}
 nav .links a:hover{opacity:1}
-nav .btn{min-height:42px;padding:0 18px;font-size:15px;background:#fff;color:var(--blue);opacity:1!important}
+nav .btn{min-height:42px;padding:0 18px;font-size:15px;background:var(--ink);color:#fff;opacity:1!important}
 @media(max-width:720px){nav{gap:12px;padding:10px 16px}.logo{height:18px}nav .links{gap:14px}nav .links a{font-size:14px}nav .links a.hide-m{display:none}nav .btn{min-height:38px;padding:0 14px;font-size:14px}}
 </style>
 <nav>
-  <a class="logo" href="#inicio" aria-label="GENJ, inicio"><svg viewBox="0 -40 5748 1570" aria-hidden="true"><path d="M773 1510Q563 1510 404.5 1417.5Q246 1325 157.5 1153.5Q69 982 69 747Q69 505 161.5 333.5Q254 162 412.0 71.0Q570 -20 767 -20Q893 -20 1002.0 16.5Q1111 53 1196.0 120.5Q1281 188 1334.5 279.5Q1388 371 1403 482H1084Q1069 429 1041.5 387.5Q1014 346 974.0 317.5Q934 289 883.5 273.5Q833 258 772 258Q658 258 571.5 314.5Q485 371 436.5 480.0Q388 589 388 744Q388 899 436.0 1008.0Q484 1117 570.5 1174.5Q657 1232 775 1232Q882 1232 957.5 1193.5Q1033 1155 1073.5 1085.0Q1114 1015 1114 920L1178 930H795V693H1418V881Q1418 1077 1335.0 1218.0Q1252 1359 1106.5 1434.5Q961 1510 773 1510Z M1546.04 1490V0H2550.04V260H1860.04V610H2498.04V865H1860.04V1230H2552.04V1490Z M3938.08 0V1490H3666.08L3019.08 553H3006.08V1490H2692.08V0H2968.08L3611.08 937H3624.08V0Z M4504.12 1510Q4369.12 1510 4256.12 1462.0Q4143.12 1414 4075.12 1317.0Q4007.12 1220 4007.12 1070V1053H4321.12V1070Q4321.12 1129 4344.12 1171.0Q4367.12 1213 4408.12 1235.5Q4449.12 1258 4504.12 1258Q4562.12 1258 4602.62 1233.0Q4643.12 1208 4664.12 1159.5Q4685.12 1111 4685.12 1040V0H4996.12V1040Q4996.12 1183 4936.12 1289.0Q4876.12 1395 4765.62 1452.5Q4655.12 1510 4504.12 1510Z" fill="#ffffff"/><circle cx="5494" cy="253" r="253" fill="#ff4a2e"/></svg></a>
+  <a class="logo" href="#inicio" aria-label="GENJ, inicio"><svg viewBox="0 -40 5748 1570" aria-hidden="true"><path d="M773 1510Q563 1510 404.5 1417.5Q246 1325 157.5 1153.5Q69 982 69 747Q69 505 161.5 333.5Q254 162 412.0 71.0Q570 -20 767 -20Q893 -20 1002.0 16.5Q1111 53 1196.0 120.5Q1281 188 1334.5 279.5Q1388 371 1403 482H1084Q1069 429 1041.5 387.5Q1014 346 974.0 317.5Q934 289 883.5 273.5Q833 258 772 258Q658 258 571.5 314.5Q485 371 436.5 480.0Q388 589 388 744Q388 899 436.0 1008.0Q484 1117 570.5 1174.5Q657 1232 775 1232Q882 1232 957.5 1193.5Q1033 1155 1073.5 1085.0Q1114 1015 1114 920L1178 930H795V693H1418V881Q1418 1077 1335.0 1218.0Q1252 1359 1106.5 1434.5Q961 1510 773 1510Z M1546.04 1490V0H2550.04V260H1860.04V610H2498.04V865H1860.04V1230H2552.04V1490Z M3938.08 0V1490H3666.08L3019.08 553H3006.08V1490H2692.08V0H2968.08L3611.08 937H3624.08V0Z M4504.12 1510Q4369.12 1510 4256.12 1462.0Q4143.12 1414 4075.12 1317.0Q4007.12 1220 4007.12 1070V1053H4321.12V1070Q4321.12 1129 4344.12 1171.0Q4367.12 1213 4408.12 1235.5Q4449.12 1258 4504.12 1258Q4562.12 1258 4602.62 1233.0Q4643.12 1208 4664.12 1159.5Q4685.12 1111 4685.12 1040V0H4996.12V1040Q4996.12 1183 4936.12 1289.0Q4876.12 1395 4765.62 1452.5Q4655.12 1510 4504.12 1510Z" fill="#2233ff"/><circle cx="5494" cy="253" r="253" fill="#ff4a2e"/></svg></a>
+  <span class="tag">Reels para negocios de Mar del Plata</span>
   <div class="links">
     <a href="#trabajos">Trabajos</a><a href="#planes">Planes</a><a class="hide-m" href="#proceso">Cómo trabajamos</a>
     <a class="btn" href="https://wa.me/5492236896006?text=Hola%20GENJ%2C%20quiero%20info%20para%20mi%20negocio">WhatsApp</a>
@@ -55,38 +59,85 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px;background:#fff;color:var
 </nav>
 
 <style>
-.hero{background:var(--blue);color:#fff;padding:clamp(40px,6vw,80px) max(5vw,16px) clamp(150px,16vw,200px)}
-.hero .wrap{display:block}
-.hero .low{display:flex;flex-wrap:wrap;gap:20px 48px;align-items:flex-end;justify-content:space-between;margin-top:clamp(20px,3vw,36px)}
-.hero .low p{max-width:34em}
-.hero h1{font-size:clamp(40px,6.6vw,96px);line-height:.98;letter-spacing:-.045em;max-width:13ch}
-.hero p{margin:0;font-size:clamp(17px,1.6vw,20px);line-height:1.5}
+.hero{padding:clamp(24px,4vw,56px) max(5vw,16px) clamp(44px,6vw,88px)}
+.hero .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"hl viz" "hb viz";column-gap:clamp(32px,4vw,64px);row-gap:28px;align-items:center}
+.hero .hl{grid-area:hl;align-self:end;display:flex;flex-direction:column;gap:24px}
+.hero .viz{grid-area:viz}
+.hero .hb{grid-area:hb;align-self:start;display:flex;flex-direction:column;gap:20px}
+.hero h1{font-size:clamp(50px,6.6vw,96px);line-height:.96;letter-spacing:-.045em}
+.hero h1 em{font-style:normal;color:var(--blue)}
+.hero p{margin:0;font-size:clamp(17px,1.5vw,21px);line-height:1.5;color:#3d3b37;max-width:30em}
 .hero .row{display:flex;flex-wrap:wrap;gap:10px}
-.hero .btn.ghost{border-color:rgba(255,255,255,.6);color:#fff}
-@media(max-width:480px){.hero .row{flex-wrap:nowrap}.hero .row .btn{padding:0 16px;font-size:15px;min-height:46px}}
-.reels{max-width:1240px;margin:clamp(-170px,-14vw,-120px) auto 0;padding:0 max(5vw,16px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;position:relative;z-index:2}
+.hero .trust{font-size:14px;color:var(--soft);max-width:none}
+.hero .trust b{color:var(--ink);font-weight:600}
+.viz{position:relative;width:100%;max-width:600px;aspect-ratio:600/560;margin:0 0 0 auto}
+.viz>*{position:absolute}
+.viz .ln{inset:0;width:100%;height:100%;overflow:visible}
+.viz .ln path{fill:none;stroke:var(--blue);stroke-width:2;stroke-dasharray:6 8;vector-effect:non-scaling-stroke;animation:vzDash 2.5s linear infinite}
+.viz .k{font:700 clamp(10px,1vw,12px)/1 'Space Grotesk',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+.viz .loc{left:0;top:12%;width:40%;height:54%;object-fit:cover;border-radius:18px;transform:rotate(-4deg);box-shadow:0 20px 40px rgba(17,17,17,.16)}
+.viz .ph{left:31%;top:7%;width:38%;height:82%;border:clamp(6px,.7vw,9px) solid #111;border-radius:clamp(24px,2.6vw,36px);overflow:hidden;background:#111;box-shadow:0 30px 60px rgba(34,51,255,.22),0 12px 24px rgba(17,17,17,.18);animation:vzFloat 6s ease-in-out infinite}
+.viz .ph img,.viz .ph video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.viz .chat{right:0;top:52%;width:46%;height:46%;background:#ebe6dc;border-radius:20px;padding:clamp(9px,1vw,14px);display:flex;flex-direction:column;gap:8px;font-size:clamp(11px,1.05vw,14px);line-height:1.35;box-shadow:0 24px 48px rgba(17,17,17,.14)}
+.viz .msgs{flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;overflow:hidden;-webkit-mask-image:linear-gradient(transparent,#000 22%);mask-image:linear-gradient(transparent,#000 22%);transition:opacity .4s}
+.viz .msgs.out{opacity:0}
+.viz .m{flex:none;background:#fff;border-radius:14px 14px 14px 4px;padding:8px 12px;align-self:flex-start;max-width:88%;box-shadow:0 1px 2px rgba(0,0,0,.06);animation:vzIn .35s ease-out both}
+.viz .m.r{background:#d9fdd3;border-radius:14px 14px 4px 14px;align-self:flex-end;max-width:80%}
+.viz .ty{display:flex;gap:4px;padding:11px 12px}
+.viz .ty i{width:6px;height:6px;border-radius:50%;background:#8d8a84;animation:vzTy 1s ease-in-out infinite}
+.viz .ty i:nth-child(2){animation-delay:.15s}.viz .ty i:nth-child(3){animation-delay:.3s}
+.viz .ej{font-size:.78em;color:#6b6b6b;text-align:right}
+@media(max-width:560px){.viz .k{font-size:9px;letter-spacing:.08em}.hero .viz{margin-bottom:56px}}
+@keyframes vzFloat{0%,100%{transform:rotate(-2deg) translateY(0)}50%{transform:rotate(1.5deg) translateY(-10px)}}
+@keyframes vzIn{from{opacity:0;transform:translateY(8px) scale(.97)}to{opacity:1;transform:none}}
+@keyframes vzTy{0%,60%,100%{transform:none;opacity:.5}30%{transform:translateY(-3px);opacity:1}}
+@media (prefers-reduced-motion:reduce){.viz .ln path{animation:vzDash 2.5s linear infinite!important}.viz .ty i{animation:vzTy 1s ease-in-out infinite!important}}
+@keyframes vzDash{to{stroke-dashoffset:-40}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr);grid-template-areas:"hl" "viz" "hb";row-gap:24px}.viz{margin:0 auto}.hero .row .btn{flex:1 1 100%}.hero .trust{text-align:center}}
+.top{background:var(--blue);color:#fff;padding:clamp(36px,4vw,56px) max(5vw,16px) clamp(150px,16vw,200px)}
+.top .wrap{display:flex;align-items:baseline;justify-content:space-between;gap:16px}
+.top h2{font-size:clamp(22px,2.4vw,30px);letter-spacing:-.03em}
+.top a{font-weight:600;font-size:15px;text-decoration:none;opacity:.9}
+.top a:hover{opacity:1}
+.reels{max-width:calc(1240px + 2 * max(5vw,16px));margin:clamp(-170px,-14vw,-120px) auto 0;padding:0 max(5vw,16px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;position:relative;z-index:2}
 .rc{position:relative;aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:#111;border:0;padding:0;cursor:pointer;box-shadow:0 18px 40px -18px rgba(17,17,17,.55)}
 .rc img,.rc video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .chip{position:absolute;left:12px;bottom:12px;background:#fff;color:var(--ink);border-radius:12px;padding:8px 12px;text-align:left;line-height:1.25}
-.chip b{display:block;font:600 20px/1.1 Unbounded,sans-serif;letter-spacing:-.03em;white-space:nowrap}
+.chip b{display:block;font:700 20px/1.1 'Space Grotesk',sans-serif;letter-spacing:-.03em;white-space:nowrap}
 .chip span{font-size:12px;color:var(--soft)}
 @media(max-width:860px){
  .reels{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:8px;scrollbar-width:none}.reels::-webkit-scrollbar{display:none}.rc{flex:0 0 58%;scroll-snap-align:start}}
 </style>
 <header class="hero" id="inicio">
   <div class="wrap">
-    <h1>Reels para tu negocio, todos los meses.</h1>
-    <div class="low">
+    <div class="hl">
+      <h1>De tu local al <em>feed.</em></h1>
       <p>Pensamos, grabamos y editamos los reels de tu negocio para que más gente lo conozca y te escriba.</p>
-      <div class="row"><a class="btn dark" href="https://wa.me/5492236896006?text=Hola%20GENJ%2C%20quiero%20info%20para%20mi%20negocio">Pedí tu presupuesto</a><a class="btn ghost" href="#trabajos">Ver trabajos</a></div>
+    </div>
+    <figure class="viz" role="img" aria-label="De tu local al reel, y del reel a los mensajes que te mandan por WhatsApp">
+      <svg class="ln" viewBox="0 0 600 560" preserveAspectRatio="none" aria-hidden="true"><path d="M150 380C160 440 200 455 215 430"/><path d="M425 200C480 210 505 250 500 300"/></svg>
+      <span class="k" style="left:1%;top:5%">01 · Tu local</span>
+      <img class="loc" src="media/hero-local.jpg" alt="" width="600" height="683">
+      <span class="k" style="left:38%;top:0">02 · El reel</span>
+      <div class="ph"><img src="media/hero-reel.jpg" alt=""><video id="heroVid" muted loop playsinline preload="none" poster="media/hero-reel.jpg"></video></div>
+      <span class="k" style="right:1%;top:47%">03 · Te escriben</span>
+      <div class="chat" aria-hidden="true">
+        <div class="msgs" id="heroChat"><span class="m">¡Hola! Vi el reel del chocolate con malvaviscos</span><span class="m">¿Tienen mesa para 4 el sábado?</span><span class="m r">¡Hola! Sí, ¿a qué hora los esperamos?</span></div>
+        <span class="ej">Mensajes de ejemplo</span>
+      </div>
+    </figure>
+    <div class="hb">
+      <div class="row"><a class="btn blue" href="https://wa.me/5492236896006?text=Hola%20GENJ%2C%20quiero%20info%20para%20mi%20negocio">Pedí tu presupuesto</a><a class="btn line" href="#trabajos">Ver trabajos</a></div>
+      <p class="trust">Ya trabajamos con <b>Fuji Cafe MDQ</b> · <b>Laser3d</b> · <b>Casa Blanco</b></p>
     </div>
   </div>
 </header>
+<section class="top" aria-labelledby="topT"><div class="wrap"><h2 id="topT">Lo más visto</h2><a href="#trabajos">Ver todos los trabajos →</a></div></section>
 <div class="reels" id="reels"></div>
 
 <style>
 .clients{background:var(--ink);color:var(--bg);margin-top:clamp(48px,6vw,72px);padding:26px max(5vw,16px)}
-.clients .wrap{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;font:500 clamp(13px,1.2vw,15px) Unbounded,sans-serif;letter-spacing:-.01em;text-align:center;color:#e9e5dd}
+.clients .wrap{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;font:500 clamp(14px,1.3vw,16px) 'Space Grotesk',sans-serif;letter-spacing:-.01em;text-align:center;color:#e9e5dd}
 .clients .lbl{grid-column:1/-1;color:#a9a49b;font:400 14px Inter,sans-serif;letter-spacing:0;margin:0 0 14px}
 .clients .dot{display:none}
 .clients .c{display:flex;align-items:center;justify-content:center;min-height:108px;padding:14px 10px;border-top:1px solid rgba(243,241,236,.16);border-left:1px solid rgba(243,241,236,.16)}
@@ -99,13 +150,13 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px;background:#fff;color:var
 <style>
 .thead{display:flex;flex-wrap:wrap;gap:20px;align-items:end;justify-content:space-between;margin-bottom:28px}
 .thead p{margin:12px 0 0;color:var(--soft);max-width:34em}
-.thead .tot{font:600 clamp(16px,1.6vw,20px)/1.2 Unbounded,sans-serif;letter-spacing:-.02em;color:var(--blue);margin-top:10px}
+.thead .tot{font:700 clamp(16px,1.6vw,20px)/1.2 'Space Grotesk',sans-serif;letter-spacing:-.02em;color:var(--blue);margin-top:10px}
 .tabs{display:flex;gap:4px;padding:4px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
 .tab{min-height:42px;padding:0 18px;border-radius:999px;border:0;background:transparent;color:var(--soft);font:600 15px Inter,sans-serif;cursor:pointer}
 .tab[aria-selected=true]{background:var(--blue);color:#fff}
 .fila{margin-top:40px}
 .fh{display:flex;align-items:baseline;gap:8px 16px;flex-wrap:wrap;margin-bottom:14px}
-.fh h3{font:600 clamp(20px,2.2vw,26px)/1.1 Unbounded,sans-serif;letter-spacing:-.03em}
+.fh h3{font:700 clamp(20px,2.2vw,26px)/1.1 'Space Grotesk',sans-serif;letter-spacing:-.03em}
 .fh .ar{margin-left:auto;display:flex;gap:8px}
 .fh .ar button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;display:grid;place-items:center}
 .fh .ar button:hover{background:var(--ink);color:#fff}
@@ -121,7 +172,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px;background:#fff;color:var
 .w::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.3) 0,transparent 20%,transparent 48%,rgba(0,0,0,.85) 100%);pointer-events:none}
 .w .bd{position:absolute;top:12px;left:12px;z-index:2;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:#fff;color:var(--ink)}
 .w .ov{position:absolute;left:14px;right:14px;bottom:14px;z-index:2}
-.w .n{font:600 28px/1 Unbounded,sans-serif;letter-spacing:-.04em;white-space:nowrap}
+.w .n{font:700 28px/1 'Space Grotesk',sans-serif;letter-spacing:-.04em;white-space:nowrap}
 .w .n small{font:500 13px Inter,sans-serif;margin-left:6px;letter-spacing:0;color:#ece8e0}
 .w h3{font:600 16px/1.25 Inter,sans-serif;letter-spacing:-.01em;margin-top:8px}
 .w .cl{font-size:13px;color:#dcd7ce;margin-top:3px}
@@ -172,7 +223,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px;background:#fff;color:var
 .st{border-top:2px solid var(--ink);padding-top:22px}
 .st .i{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--blue);color:#fff}
 .st svg{width:24px;height:24px}
-.st h3{font:600 20px/1.2 Unbounded,sans-serif;letter-spacing:-.03em;margin:18px 0 8px}
+.st h3{font:700 20px/1.2 'Space Grotesk',sans-serif;letter-spacing:-.03em;margin:18px 0 8px}
 .st p{margin:0;color:var(--soft);font-size:15px}
 @media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}}
@@ -241,7 +292,7 @@ footer .logo{height:18px}
 .info h3{font-size:clamp(22px,2.4vw,30px);margin:8px 0 18px}
 .ms{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
 .ms div{padding:10px 14px;border-radius:14px;background:var(--blue)}
-.ms b{display:block;font:600 20px/1.1 Unbounded,sans-serif;letter-spacing:-.03em;white-space:nowrap}
+.ms b{display:block;font:700 20px/1.1 'Space Grotesk',sans-serif;letter-spacing:-.03em;white-space:nowrap}
 .ms small{font-size:12px;color:#dfe2ff}
 .info dl{margin:0 0 22px;font-size:15px}
 .info dt{color:#a8a097;font-size:13px;margin-top:12px}
@@ -334,6 +385,19 @@ const cover=t=>t.poster?`<img src="${esc(t.poster)}" alt="" loading="lazy">`:art
 const saveData=!!(navigator.connection&&navigator.connection.saveData);
 const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const byViews=(a,b)=>main(b)[1]-main(a)[1];
+// Portada: el reel del celular se carga y reproduce solo mientras se ve
+const hv=document.getElementById('heroVid');
+if(hv&&!saveData&&!calm){new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting){if(!hv.src)hv.src='media/hero-reel.mp4';hv.play().catch(()=>{})}else hv.pause()}},{threshold:.3}).observe(hv)}else if(hv)hv.remove();
+// Portada: conversación de ejemplo que se repite mientras se ve
+const CHAT=[[0,'¡Hola! Vi el reel del chocolate con malvaviscos'],[0,'¿Tienen mesa para 4 el sábado?'],[1,'¡Hola! Sí, ¿a qué hora los esperamos?'],[0,'A las 18'],[1,'Listo, quedan reservados. ¡Los esperamos!'],[0,'Genial, gracias']];
+const hc=document.getElementById('heroChat');
+if(hc){let on=false,run=0;const wait=ms=>new Promise(r=>setTimeout(r,ms));
+ const bub=(r,html)=>{const b=document.createElement('span');b.className='m'+(r?' r':'');b.innerHTML=html;hc.append(b);while(hc.children.length>6)hc.firstChild.remove();return b};
+ async function loop(id){while(on&&id===run){hc.classList.remove('out');hc.textContent='';await wait(600);
+  for(const[r,t]of CHAT){if(!on||id!==run)return;const ty=bub(r,'');ty.classList.add('ty');ty.innerHTML='<i></i><i></i><i></i>';await wait(r?1300:1000);ty.remove();bub(r,'').textContent=t;await wait(1300)}
+  await wait(3200);hc.classList.add('out');await wait(500)}}
+ new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting&&!on){on=true;loop(++run)}else if(!e.isIntersecting){on=false;run++}}},{threshold:.2}).observe(hc)}
+const navEl=document.querySelector('nav');addEventListener('scroll',()=>navEl.classList.toggle('sc',scrollY>8),{passive:true});
 
 // Portada: cifra gigante y reels superpuestos
 const vt=TRABAJOS.reduce((s,t)=>s+(t.m.vistas||0),0);
