@@ -5,17 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GENJ Portfolio</title>
 <meta name="claude:search" content="Portfolio web de GENJ, un equipo que hace reels y contenido para Instagram, webs y cursos para comercios. Arranca con el título De tu local al feed y una ilustración animada del local, el reel y los mensajes por WhatsApp; después una franja azul con los reels más vistos superpuestos, una franja negra de clientes, la grilla de trabajos con visor a pantalla completa deslizable como Instagram, planes mensuales sin precio y contacto por WhatsApp.">
-<meta name="theme-color" content="#f3f1ec">
+<meta name="theme-color" content="#faf5ed">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 /* VOICE agencia joven y segura, cercana, sin vueltas
    IDEA del local al feed: portada clara con el recorrido local → reel → mensajes; franja azul con reels pegados encima
    PICTURE la foto del local, el celular con el reel y el chat de WhatsApp, unidos por líneas punteadas
-   COLOUR azul eléctrico #2233ff dominante, crema #f3f1ec de fondo, negro, rojo grabación sólo en el punto del logo
+   COLOUR 60/30/10: papel #faf5ed de fondo, azul #2233ff primario, naranja #ffa113 acento (punto del logo y botones de cierre); tinta azul noche #0d152a, lavanda #c8c8fe de apoyo
    TYPE Space Grotesk 700 para cifras y títulos, Inter para texto
    LAYOUT laptop: título y botones a la izquierda, ilustración a la derecha, reels en fila abajo; teléfono: título, texto, ilustración, botones, reels en carrusel */
-:root{color-scheme:light;--bg:#f3f1ec;--ink:#111;--soft:#5d5a55;--line:#dcd8cf;--blue:#2233ff;--red:#ff4a2e;--card:#fff}
+:root{color-scheme:light;--bg:#faf5ed;--ink:#0d152a;--soft:#5a6072;--line:#e5ddcf;--blue:#2233ff;--lav:#c8c8fe;--accent:#ffa113;--card:#fff}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:76px;background:var(--bg)}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -30,14 +30,14 @@ a{color:inherit}
 .btn.line{border-color:var(--ink);color:var(--ink);background:transparent}
 .btn svg{width:18px;height:18px}
 .lbl{font-size:14px;color:var(--soft)}
-:focus-visible{outline:3px solid #ffd23f;outline-offset:3px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
 <style>
-nav{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:28px;padding:16px max(5vw,16px);background:rgba(243,241,236,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:var(--ink);border-bottom:1px solid transparent;transition:border-color .2s}
+nav{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:28px;padding:16px max(5vw,16px);background:rgba(250,245,237,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:var(--ink);border-bottom:1px solid transparent;transition:border-color .2s}
 nav.sc{border-bottom-color:var(--line)}
 nav .tag{font-size:14px;color:var(--soft)}
 @media(max-width:1000px){nav .tag{display:none}}
@@ -50,7 +50,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px;background:var(--ink);col
 @media(max-width:720px){nav{gap:12px;padding:10px 16px}.logo{height:18px}nav .links{gap:14px}nav .links a{font-size:14px}nav .links a.hide-m{display:none}nav .btn{min-height:38px;padding:0 14px;font-size:14px}}
 </style>
 <nav>
-  <a class="logo" href="#inicio" aria-label="GENJ, inicio"><svg viewBox="0 -40 5748 1570" aria-hidden="true"><path d="M773 1510Q563 1510 404.5 1417.5Q246 1325 157.5 1153.5Q69 982 69 747Q69 505 161.5 333.5Q254 162 412.0 71.0Q570 -20 767 -20Q893 -20 1002.0 16.5Q1111 53 1196.0 120.5Q1281 188 1334.5 279.5Q1388 371 1403 482H1084Q1069 429 1041.5 387.5Q1014 346 974.0 317.5Q934 289 883.5 273.5Q833 258 772 258Q658 258 571.5 314.5Q485 371 436.5 480.0Q388 589 388 744Q388 899 436.0 1008.0Q484 1117 570.5 1174.5Q657 1232 775 1232Q882 1232 957.5 1193.5Q1033 1155 1073.5 1085.0Q1114 1015 1114 920L1178 930H795V693H1418V881Q1418 1077 1335.0 1218.0Q1252 1359 1106.5 1434.5Q961 1510 773 1510Z M1546.04 1490V0H2550.04V260H1860.04V610H2498.04V865H1860.04V1230H2552.04V1490Z M3938.08 0V1490H3666.08L3019.08 553H3006.08V1490H2692.08V0H2968.08L3611.08 937H3624.08V0Z M4504.12 1510Q4369.12 1510 4256.12 1462.0Q4143.12 1414 4075.12 1317.0Q4007.12 1220 4007.12 1070V1053H4321.12V1070Q4321.12 1129 4344.12 1171.0Q4367.12 1213 4408.12 1235.5Q4449.12 1258 4504.12 1258Q4562.12 1258 4602.62 1233.0Q4643.12 1208 4664.12 1159.5Q4685.12 1111 4685.12 1040V0H4996.12V1040Q4996.12 1183 4936.12 1289.0Q4876.12 1395 4765.62 1452.5Q4655.12 1510 4504.12 1510Z" fill="#2233ff"/><circle cx="5494" cy="253" r="253" fill="#ff4a2e"/></svg></a>
+  <a class="logo" href="#inicio" aria-label="GENJ, inicio"><svg viewBox="0 -40 5748 1570" aria-hidden="true"><path d="M773 1510Q563 1510 404.5 1417.5Q246 1325 157.5 1153.5Q69 982 69 747Q69 505 161.5 333.5Q254 162 412.0 71.0Q570 -20 767 -20Q893 -20 1002.0 16.5Q1111 53 1196.0 120.5Q1281 188 1334.5 279.5Q1388 371 1403 482H1084Q1069 429 1041.5 387.5Q1014 346 974.0 317.5Q934 289 883.5 273.5Q833 258 772 258Q658 258 571.5 314.5Q485 371 436.5 480.0Q388 589 388 744Q388 899 436.0 1008.0Q484 1117 570.5 1174.5Q657 1232 775 1232Q882 1232 957.5 1193.5Q1033 1155 1073.5 1085.0Q1114 1015 1114 920L1178 930H795V693H1418V881Q1418 1077 1335.0 1218.0Q1252 1359 1106.5 1434.5Q961 1510 773 1510Z M1546.04 1490V0H2550.04V260H1860.04V610H2498.04V865H1860.04V1230H2552.04V1490Z M3938.08 0V1490H3666.08L3019.08 553H3006.08V1490H2692.08V0H2968.08L3611.08 937H3624.08V0Z M4504.12 1510Q4369.12 1510 4256.12 1462.0Q4143.12 1414 4075.12 1317.0Q4007.12 1220 4007.12 1070V1053H4321.12V1070Q4321.12 1129 4344.12 1171.0Q4367.12 1213 4408.12 1235.5Q4449.12 1258 4504.12 1258Q4562.12 1258 4602.62 1233.0Q4643.12 1208 4664.12 1159.5Q4685.12 1111 4685.12 1040V0H4996.12V1040Q4996.12 1183 4936.12 1289.0Q4876.12 1395 4765.62 1452.5Q4655.12 1510 4504.12 1510Z" fill="#2233ff"/><circle cx="5494" cy="253" r="253" fill="#ffa113"/></svg></a>
   <span class="tag">Reels para negocios de Mar del Plata</span>
   <div class="links">
     <a href="#trabajos">Trabajos</a><a href="#planes">Planes</a><a class="hide-m" href="#proceso">Cómo trabajamos</a>
@@ -66,7 +66,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px;background:var(--ink);col
 .hero .hb{grid-area:hb;align-self:start;display:flex;flex-direction:column;gap:20px}
 .hero h1{font-size:clamp(50px,6.6vw,96px);line-height:.96;letter-spacing:-.045em}
 .hero h1 em{font-style:normal;color:var(--blue)}
-.hero p{margin:0;font-size:clamp(17px,1.5vw,21px);line-height:1.5;color:#3d3b37;max-width:30em}
+.hero p{margin:0;font-size:clamp(17px,1.5vw,21px);line-height:1.5;color:#2e3548;max-width:30em}
 .hero .row{display:flex;flex-wrap:wrap;gap:10px}
 .hero .trust{font-size:14px;color:var(--soft);max-width:none}
 .hero .trust b{color:var(--ink);font-weight:600}
@@ -75,18 +75,18 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px;background:var(--ink);col
 .viz .ln{inset:0;width:100%;height:100%;overflow:visible}
 .viz .ln path{fill:none;stroke:var(--blue);stroke-width:2;stroke-dasharray:6 8;vector-effect:non-scaling-stroke;animation:vzDash 2.5s linear infinite}
 .viz .k{font:700 clamp(10px,1vw,12px)/1 'Space Grotesk',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
-.viz .loc{left:0;top:12%;width:40%;height:54%;object-fit:cover;border-radius:18px;transform:rotate(-4deg);box-shadow:0 20px 40px rgba(17,17,17,.16)}
-.viz .ph{left:31%;top:7%;width:38%;height:82%;border:clamp(6px,.7vw,9px) solid #111;border-radius:clamp(24px,2.6vw,36px);overflow:hidden;background:#111;box-shadow:0 30px 60px rgba(34,51,255,.22),0 12px 24px rgba(17,17,17,.18);animation:vzFloat 6s ease-in-out infinite}
+.viz .loc{left:0;top:12%;width:40%;height:54%;object-fit:cover;border-radius:18px;transform:rotate(-4deg);box-shadow:0 20px 40px rgba(13,21,42,.16)}
+.viz .ph{left:31%;top:7%;width:38%;height:82%;border:clamp(6px,.7vw,9px) solid var(--ink);border-radius:clamp(24px,2.6vw,36px);overflow:hidden;background:var(--ink);box-shadow:0 30px 60px rgba(34,51,255,.22),0 12px 24px rgba(13,21,42,.18);animation:vzFloat 6s ease-in-out infinite}
 .viz .ph img,.viz .ph video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.viz .chat{right:0;top:52%;width:46%;height:46%;background:#ebe6dc;border-radius:20px;padding:clamp(9px,1vw,14px);display:flex;flex-direction:column;gap:8px;font-size:clamp(11px,1.05vw,14px);line-height:1.35;box-shadow:0 24px 48px rgba(17,17,17,.14)}
+.viz .chat{right:0;top:52%;width:46%;height:46%;background:var(--lav);border-radius:20px;padding:clamp(9px,1vw,14px);display:flex;flex-direction:column;gap:8px;font-size:clamp(11px,1.05vw,14px);line-height:1.35;box-shadow:0 24px 48px rgba(13,21,42,.14)}
 .viz .msgs{flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;overflow:hidden;-webkit-mask-image:linear-gradient(transparent,#000 22%);mask-image:linear-gradient(transparent,#000 22%);transition:opacity .4s}
 .viz .msgs.out{opacity:0}
 .viz .m{flex:none;background:#fff;border-radius:14px 14px 14px 4px;padding:8px 12px;align-self:flex-start;max-width:88%;box-shadow:0 1px 2px rgba(0,0,0,.06);animation:vzIn .35s ease-out both}
 .viz .m.r{background:#d9fdd3;border-radius:14px 14px 4px 14px;align-self:flex-end;max-width:80%}
 .viz .ty{display:flex;gap:4px;padding:11px 12px}
-.viz .ty i{width:6px;height:6px;border-radius:50%;background:#8d8a84;animation:vzTy 1s ease-in-out infinite}
+.viz .ty i{width:6px;height:6px;border-radius:50%;background:#5a6072;animation:vzTy 1s ease-in-out infinite}
 .viz .ty i:nth-child(2){animation-delay:.15s}.viz .ty i:nth-child(3){animation-delay:.3s}
-.viz .ej{font-size:.78em;color:#6b6b6b;text-align:right}
+.viz .ej{font-size:.78em;color:#3a4157;text-align:right}
 @media(max-width:560px){.viz .k{font-size:9px;letter-spacing:.08em}.hero .viz{margin-bottom:56px}}
 @keyframes vzFloat{0%,100%{transform:rotate(-2deg) translateY(0)}50%{transform:rotate(1.5deg) translateY(-10px)}}
 @keyframes vzIn{from{opacity:0;transform:translateY(8px) scale(.97)}to{opacity:1;transform:none}}
@@ -100,7 +100,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px;background:var(--ink);col
 .top a{font-weight:600;font-size:15px;text-decoration:none;opacity:.9}
 .top a:hover{opacity:1}
 .reels{max-width:calc(1240px + 2 * max(5vw,16px));margin:clamp(-170px,-14vw,-120px) auto 0;padding:0 max(5vw,16px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;position:relative;z-index:2}
-.rc{position:relative;aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:#111;border:0;padding:0;cursor:pointer;box-shadow:0 18px 40px -18px rgba(17,17,17,.55)}
+.rc{position:relative;aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:var(--ink);border:0;padding:0;cursor:pointer;box-shadow:0 18px 40px -18px rgba(13,21,42,.55)}
 .rc img,.rc video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .chip{position:absolute;left:12px;bottom:12px;background:#fff;color:var(--ink);border-radius:12px;padding:8px 12px;text-align:left;line-height:1.25}
 .chip b{display:block;font:700 20px/1.1 'Space Grotesk',sans-serif;letter-spacing:-.03em;white-space:nowrap}
@@ -137,13 +137,13 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px;background:var(--ink);col
 
 <style>
 .clients{background:var(--ink);color:var(--bg);margin-top:clamp(48px,6vw,72px);padding:26px max(5vw,16px)}
-.clients .wrap{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;font:500 clamp(14px,1.3vw,16px) 'Space Grotesk',sans-serif;letter-spacing:-.01em;text-align:center;color:#e9e5dd}
-.clients .lbl{grid-column:1/-1;color:#a9a49b;font:400 14px Inter,sans-serif;letter-spacing:0;margin:0 0 14px}
+.clients .wrap{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;font:500 clamp(14px,1.3vw,16px) 'Space Grotesk',sans-serif;letter-spacing:-.01em;text-align:center;color:#e6e8f2}
+.clients .lbl{grid-column:1/-1;color:#9aa1b8;font:400 14px Inter,sans-serif;letter-spacing:0;margin:0 0 14px}
 .clients .dot{display:none}
-.clients .c{display:flex;align-items:center;justify-content:center;min-height:108px;padding:14px 10px;border-top:1px solid rgba(243,241,236,.16);border-left:1px solid rgba(243,241,236,.16)}
+.clients .c{display:flex;align-items:center;justify-content:center;min-height:108px;padding:14px 10px;border-top:1px solid rgba(250,245,237,.16);border-left:1px solid rgba(250,245,237,.16)}
 .clients .c img{display:block;height:var(--h);width:auto;max-width:86%;object-fit:contain}
 .clients .c:nth-child(5n+2){border-left:0}
-@media(max-width:720px){.clients .wrap{grid-template-columns:repeat(2,minmax(0,1fr));font-size:14px}.clients .c{border-left:0}.clients .c:nth-child(even){border-right:1px solid rgba(243,241,236,.16)}.clients .c{min-height:92px}.clients .c img{height:calc(var(--h)*.82)}}
+@media(max-width:720px){.clients .wrap{grid-template-columns:repeat(2,minmax(0,1fr));font-size:14px}.clients .c{border-left:0}.clients .c:nth-child(even){border-right:1px solid rgba(250,245,237,.16)}.clients .c{min-height:92px}.clients .c img{height:calc(var(--h)*.82)}}
 </style>
 <section class="clients" aria-label="Clientes"><div class="wrap" id="clients"><span class="lbl">Trabajaron con nosotros</span></div></section>
 
@@ -193,16 +193,16 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px;background:var(--ink);col
 .p.hot{background:var(--blue);color:#fff}
 .p .k{font-size:13px;font-weight:600;min-height:20px;color:var(--blue)}
 .p .k::after{content:''}
-.p.hot .k{color:#fff}
+.p.hot .k{align-self:flex-start;background:var(--accent);color:var(--ink);padding:3px 10px;border-radius:999px}
 .p h3{font-size:30px;margin:6px 0 6px}
 .p .for{color:var(--soft);font-size:15px;margin:0 0 20px}
-.p.hot .for{color:#dfe2ff}
+.p.hot .for{color:var(--lav)}
 .p ul{list-style:none;margin:0 0 28px;padding:0;border-top:1px solid var(--line)}
 .p.hot ul{border-color:rgba(255,255,255,.25)}
 .p li{padding:11px 0;border-bottom:1px solid var(--line);font-size:15px}
 .p.hot li{border-color:rgba(255,255,255,.25)}
 .p .btn{margin-top:auto}
-.p.hot .btn{background:#fff;color:var(--blue)}
+.p.hot .btn{background:var(--accent);color:var(--ink)}
 .plans .lbl{margin-top:18px}
 .pl.two{grid-template-columns:repeat(2,minmax(0,1fr))}
 .plans h3.sub{font-size:22px;margin-top:44px}
@@ -221,7 +221,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px;background:var(--ink);col
 .proc{background:var(--card)}
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:40px}
 .st{border-top:2px solid var(--ink);padding-top:22px}
-.st .i{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--blue);color:#fff}
+.st .i{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--lav);color:var(--blue)}
 .st svg{width:24px;height:24px}
 .st h3{font:700 20px/1.2 'Space Grotesk',sans-serif;letter-spacing:-.03em;margin:18px 0 8px}
 .st p{margin:0;color:var(--soft);font-size:15px}
@@ -248,7 +248,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px;background:var(--ink);col
 .lema p{margin:22px 0 0;font-size:clamp(17px,1.5vw,19px);color:var(--soft);max-width:34em;text-align:center}
 .lema .who{text-align:center}
 @media(max-width:860px){.lema .wrap{grid-template-columns:minmax(0,1fr)}.lema h2{max-width:none}}
-.lema h2 .d{display:inline-block;width:.22em;height:.22em;border-radius:50%;background:var(--red);vertical-align:.5em;margin-left:.1em}
+.lema h2 .d{display:inline-block;width:.22em;height:.22em;border-radius:50%;background:var(--accent);vertical-align:.5em;margin-left:.1em}
 </style>
 <section class="band lema" id="equipo"><div class="wrap">
   <h2>Pensamos, grabamos y editamos. Todo con el mismo equipo.<span class="d" aria-hidden="true"></span></h2>
@@ -262,8 +262,8 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px;background:var(--ink);col
 .cta{background:var(--blue);color:#fff}
 .cta .wrap{display:flex;flex-wrap:wrap;gap:24px 40px;align-items:center;justify-content:space-between}
 .cta p{margin:12px 0 0;font-size:18px;opacity:.92}
-.cta .btn{background:#fff;color:var(--blue);min-height:58px;padding:0 28px;font-size:17px}
-footer{background:var(--ink);color:#a9a49b;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between;font-size:14px}
+.cta .btn{background:var(--accent);color:var(--ink);min-height:58px;padding:0 28px;font-size:17px}
+footer{background:var(--ink);color:#9aa1b8;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between;font-size:14px}
 footer .logo{height:18px}
 </style>
 <section class="band cta" id="contacto">
@@ -272,7 +272,7 @@ footer .logo{height:18px}
     <a class="btn" href="https://wa.me/5492236896006?text=Hola%20GENJ%2C%20quiero%20info%20para%20mi%20negocio"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.2z"/></svg>Escribinos por WhatsApp</a>
   </div>
 </section>
-<footer class="band" style="padding-block:28px"><span class="logo"><svg viewBox="0 -40 5748 1570" aria-hidden="true"><path d="M773 1510Q563 1510 404.5 1417.5Q246 1325 157.5 1153.5Q69 982 69 747Q69 505 161.5 333.5Q254 162 412.0 71.0Q570 -20 767 -20Q893 -20 1002.0 16.5Q1111 53 1196.0 120.5Q1281 188 1334.5 279.5Q1388 371 1403 482H1084Q1069 429 1041.5 387.5Q1014 346 974.0 317.5Q934 289 883.5 273.5Q833 258 772 258Q658 258 571.5 314.5Q485 371 436.5 480.0Q388 589 388 744Q388 899 436.0 1008.0Q484 1117 570.5 1174.5Q657 1232 775 1232Q882 1232 957.5 1193.5Q1033 1155 1073.5 1085.0Q1114 1015 1114 920L1178 930H795V693H1418V881Q1418 1077 1335.0 1218.0Q1252 1359 1106.5 1434.5Q961 1510 773 1510Z M1546.04 1490V0H2550.04V260H1860.04V610H2498.04V865H1860.04V1230H2552.04V1490Z M3938.08 0V1490H3666.08L3019.08 553H3006.08V1490H2692.08V0H2968.08L3611.08 937H3624.08V0Z M4504.12 1510Q4369.12 1510 4256.12 1462.0Q4143.12 1414 4075.12 1317.0Q4007.12 1220 4007.12 1070V1053H4321.12V1070Q4321.12 1129 4344.12 1171.0Q4367.12 1213 4408.12 1235.5Q4449.12 1258 4504.12 1258Q4562.12 1258 4602.62 1233.0Q4643.12 1208 4664.12 1159.5Q4685.12 1111 4685.12 1040V0H4996.12V1040Q4996.12 1183 4936.12 1289.0Q4876.12 1395 4765.62 1452.5Q4655.12 1510 4504.12 1510Z" fill="#ffffff"/><circle cx="5494" cy="253" r="253" fill="#ff4a2e"/></svg></span><span>Mar del Plata · WhatsApp 223 689-6006</span></footer>
+<footer class="band" style="padding-block:28px"><span class="logo"><svg viewBox="0 -40 5748 1570" aria-hidden="true"><path d="M773 1510Q563 1510 404.5 1417.5Q246 1325 157.5 1153.5Q69 982 69 747Q69 505 161.5 333.5Q254 162 412.0 71.0Q570 -20 767 -20Q893 -20 1002.0 16.5Q1111 53 1196.0 120.5Q1281 188 1334.5 279.5Q1388 371 1403 482H1084Q1069 429 1041.5 387.5Q1014 346 974.0 317.5Q934 289 883.5 273.5Q833 258 772 258Q658 258 571.5 314.5Q485 371 436.5 480.0Q388 589 388 744Q388 899 436.0 1008.0Q484 1117 570.5 1174.5Q657 1232 775 1232Q882 1232 957.5 1193.5Q1033 1155 1073.5 1085.0Q1114 1015 1114 920L1178 930H795V693H1418V881Q1418 1077 1335.0 1218.0Q1252 1359 1106.5 1434.5Q961 1510 773 1510Z M1546.04 1490V0H2550.04V260H1860.04V610H2498.04V865H1860.04V1230H2552.04V1490Z M3938.08 0V1490H3666.08L3019.08 553H3006.08V1490H2692.08V0H2968.08L3611.08 937H3624.08V0Z M4504.12 1510Q4369.12 1510 4256.12 1462.0Q4143.12 1414 4075.12 1317.0Q4007.12 1220 4007.12 1070V1053H4321.12V1070Q4321.12 1129 4344.12 1171.0Q4367.12 1213 4408.12 1235.5Q4449.12 1258 4504.12 1258Q4562.12 1258 4602.62 1233.0Q4643.12 1208 4664.12 1159.5Q4685.12 1111 4685.12 1040V0H4996.12V1040Q4996.12 1183 4936.12 1289.0Q4876.12 1395 4765.62 1452.5Q4655.12 1510 4504.12 1510Z" fill="#ffffff"/><circle cx="5494" cy="253" r="253" fill="#ffa113"/></svg></span><span>Mar del Plata · WhatsApp 223 689-6006</span></footer>
 
 <style>
 .vw{position:fixed;inset:0;z-index:50;background:#000;color:#f4efea;display:none}
