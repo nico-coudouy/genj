@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GEN J · Reels para negocios de Mar del Plata</title>
 <meta name="description" content="Encontramos el código de cada marca y lo expresamos en video. Pensamos, grabamos y editamos los reels de tu negocio en Mar del Plata.">
-<meta name="claude:search" content="Portfolio web de GEN J, un equipo que hace reels y contenido para Instagram, webs y cursos para comercios. Arranca con el título De tu local al feed y una ilustración animada del local, el reel y los mensajes por WhatsApp; después una franja azul con los reels más vistos superpuestos, una franja negra de clientes, la grilla de trabajos con visor a pantalla completa deslizable como Instagram, el concepto de la marca con cuatro preguntas para encontrar el código de cada negocio, planes mensuales sin precio y contacto por WhatsApp.">
+<meta name="claude:search" content="Portfolio web de GEN J, un equipo que hace reels y contenido para Instagram, webs y cursos para comercios. Arranca con el título De tu local al feed y una ilustración animada del local, el reel y los mensajes por WhatsApp; después una franja azul con los reels más vistos superpuestos, una franja negra de clientes, los trabajos por categoría con visor a pantalla completa deslizable como Instagram, el concepto de la marca con cuatro preguntas para encontrar el código de cada negocio, planes mensuales sin precio y contacto por WhatsApp.">
 <meta name="theme-color" content="#faf5ed">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
@@ -156,10 +156,11 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px;background:var(--ink);col
 .thead{display:flex;flex-wrap:wrap;gap:20px;align-items:end;justify-content:space-between;margin-bottom:28px}
 .thead p{margin:12px 0 0;color:var(--soft);max-width:34em}
 .thead .tot{font:700 clamp(16px,1.6vw,20px)/1.2 'Space Grotesk',sans-serif;letter-spacing:-.02em;color:var(--blue);margin-top:10px}
-.tabs{display:flex;gap:4px;padding:4px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
-.tab{min-height:42px;padding:0 18px;border-radius:999px;border:0;background:transparent;color:var(--soft);font:600 15px Inter,sans-serif;cursor:pointer}
-.tab[aria-selected=true]{background:var(--blue);color:#fff}
-.fila{margin-top:40px}
+.tabs{max-width:100%;overflow-x:auto;scrollbar-width:none;display:flex;gap:4px;padding:4px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;min-height:44px;padding:0 18px;border-radius:999px;border:0;background:transparent;color:var(--soft);font:600 15px Inter,sans-serif;cursor:pointer}
+.tab[aria-pressed=true]{background:var(--blue);color:#fff}
+.fila{margin-top:28px}
 .fh{display:flex;align-items:baseline;gap:8px 16px;flex-wrap:wrap;margin-bottom:14px}
 .fh h3{font:700 clamp(20px,2.2vw,26px)/1.1 'Space Grotesk',sans-serif;letter-spacing:-.03em}
 .fh .ar{margin-left:auto;display:flex;gap:8px}
@@ -172,8 +173,8 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px;background:var(--ink);col
 @media(max-width:720px){.track>.w{flex-basis:46%}.fh .ar{display:none}}
 .w{position:relative;aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:#1b1b1b;border:0;padding:0;cursor:pointer;color:#fff;text-align:left;font:inherit}
 .w img,.w video,.w svg.g{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.w video{opacity:0;transition:opacity .4s}
-.w video.on{opacity:1}
+:is(.w,.rc) video{opacity:0;transition:opacity .4s}
+:is(.w,.rc) video.on{opacity:1}
 .w::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.3) 0,transparent 20%,transparent 48%,rgba(0,0,0,.85) 100%);pointer-events:none}
 .w .bd{position:absolute;top:12px;left:12px;z-index:2;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:#fff;color:var(--ink)}
 .w .ov{position:absolute;left:14px;right:14px;bottom:14px;z-index:2}
@@ -186,7 +187,8 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px;background:var(--ink);col
 <section class="band" id="trabajos">
   <div class="wrap">
     <div class="thead">
-      <div><h2>Trabajos</h2><div class="tot" id="tot"></div><p>Hechos para clientes reales, con sus números. Deslizá cada fila para ver más y tocá uno para verlo a pantalla completa.</p></div>
+      <div><h2>Trabajos</h2><div class="tot" id="tot"></div><p>Hechos para clientes reales, con sus números. Elegí una categoría y tocá un trabajo para verlo a pantalla completa.</p></div>
+      <div class="tabs" id="tabs" role="group" aria-label="Categorías de trabajos"></div>
     </div>
     <div id="grid"></div>
   </div>
@@ -402,7 +404,7 @@ const PLANES=[
 const CLIENTES=[
  {n:'Laser3d',logo:'laser3d',h:54},{n:'Fuji Cafe MDQ',logo:'fuji',h:74},{n:'Casa Blanco',logo:'casablanco-2',h:44},{n:'Festival Internacional de Cine de Mar del Plata',logo:'festival',h:42},{n:'Revista Apolo',logo:'apolo',h:32},
  {n:'Canal 8 Mar del Plata',logo:'canal8',h:56},{n:'Florencia Ferraro Propiedades',logo:'ferraro',h:72},{n:'HombreBomba'},{n:'DJ Lombardo'},{n:'Federico Vera'}];
-const FILAS=[{k:'comercios',t:'Comercios y productos'},{k:'eventos',t:'Eventos y cultura'},{k:'musica',t:'Música y videoclips'},{k:'tv',t:'TV y documental'},{k:'web',t:'Webs'},{k:'curso',t:'Cursos'}];
+const FILAS=[{k:'comercios',b:'Comercios',t:'Comercios y productos'},{k:'eventos',b:'Eventos',t:'Eventos y cultura'},{k:'musica',b:'Música',t:'Música y videoclips'},{k:'tv',b:'TV',t:'TV y documental'},{k:'web',b:'Webs',t:'Webs'},{k:'curso',b:'Cursos',t:'Cursos'}];
 const TIPOS={todos:'Todo',reel:'Reel',video:'Video',ads:'Anuncio',web:'Web',curso:'Curso'};
 const RED={instagram:'Instagram',tiktok:'TikTok',youtube:'YouTube',meta:'Meta Ads',web:'Web',curso:'Curso'};
 const ML={vistas:'vistas',likes:'me gusta',compartidos:'compartidos',comentarios:'comentarios',guardados:'guardados',alcance:'personas alcanzadas',mensajes:'mensajes',costo:'costo por mensaje',inversion:'inversión',visitas:'visitas por mes',pedidos:'pedidos por WhatsApp',alumnos:'alumnos',propiedades:'propiedades nuevas por mes'};
@@ -420,9 +422,32 @@ const cover=t=>t.poster?`<img src="${esc(t.poster)}" alt="" loading="lazy">`:art
 const saveData=!!(navigator.connection&&navigator.connection.saveData);
 const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const byViews=(a,b)=>main(b)[1]-main(a)[1];
-// Portada: el reel del celular se carga y reproduce solo mientras se ve
-const hv=document.getElementById('heroVid');
-if(hv&&!saveData){hv.muted=true;const go=()=>{if(!hv.src)hv.src='media/hero-reel.mp4';hv.play().catch(()=>addEventListener('pointerdown',()=>hv.play().catch(()=>{}),{once:true}))};new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting)go();else hv.pause()}},{threshold:.3}).observe(hv)}else if(hv)hv.remove();
+// Un solo video por vez en toda la página (elegir decide cuál, activar lo cambia):
+// 1) el que está bajo el mouse, 2) el celular de la portada, 3) en pantallas táctiles, la tarjeta más centrada
+const hv=document.getElementById('heroVid');if(hv&&saveData)hv.remove();
+const tactil=matchMedia('(hover: none)').matches;
+let activo=null,encima=null,espera=0;
+const videoDe=el=>{if(el===hv){if(!hv.src)hv.src='media/hero-reel.mp4';return hv}
+  let v=el.querySelector('video');if(!v){const t=TRABAJOS.find(x=>x.id===el.dataset.id);v=document.createElement('video');v.loop=true;v.playsInline=true;v.setAttribute('playsinline','');v.preload='none';v.src=t.video;v.addEventListener('playing',()=>{if(activo===el)v.classList.add('on')});el.insertBefore(v,el.querySelector('.bd,.chip'))}return v};
+const tocar=()=>{if(!activo)return;const v=videoDe(activo);v.muted=true;v.play().catch(()=>{})};
+function activar(el){if(el===activo)return;if(activo){const v=activo===hv?hv:activo.querySelector('video');if(v){v.pause();v.classList.remove('on')}}activo=el;tocar()}
+function elegir(){
+  if(saveData||document.getElementById('vw').classList.contains('open'))return activar(null);
+  if(encima&&encima.isConnected)return activar(encima);
+  const alto=innerHeight,visto=b=>Math.max(0,Math.min(b.bottom,alto)-Math.max(b.top,0))/b.height;
+  if(hv&&visto(hv.getBoundingClientRect())>=.4)return activar(hv);
+  if(!tactil||calm)return activar(null);
+  let mejor=null,dist=1e9;
+  for(const el of document.querySelectorAll('.rc,.w')){if(!TRABAJOS.find(x=>x.id===el.dataset.id)?.video)continue;const b=el.getBoundingClientRect();if(visto(b)<.6)continue;
+    // al empezar la fila gana la primera tarjeta y al final la última
+    const f=el.parentElement,fb=f.getBoundingClientRect(),max=f.scrollWidth-f.clientWidth,x=fb.left+fb.width*(max>4?f.scrollLeft/max:.5);
+    const d=Math.abs((b.top+b.bottom)/2-alto/2)+Math.abs((b.left+b.right)/2-x);if(d<dist){dist=d;mejor=el}}
+  activar(mejor)}
+const reelegir=()=>{clearTimeout(espera);espera=setTimeout(elegir,140)};
+document.addEventListener('scroll',reelegir,{passive:true,capture:true});addEventListener('resize',reelegir);
+addEventListener('pointerdown',()=>{if(activo&&videoDe(activo).paused)tocar()});
+document.addEventListener('pointerover',e=>{if(e.pointerType!=='mouse')return;const c=e.target.closest?.('.rc,.w'),n=c&&TRABAJOS.find(x=>x.id===c.dataset.id)?.video?c:null;if(n!==encima){encima=n;reelegir()}});
+document.documentElement.addEventListener('pointerleave',()=>{encima=null;reelegir()});
 // Portada: conversación de ejemplo que se repite mientras se ve
 const CHAT=[[0,'¡Hola! Vi el reel del chocolate con malvaviscos'],[0,'¿Tienen mesa para 4 el sábado?'],[1,'¡Hola! Sí, ¿a qué hora los esperamos?'],[0,'A las 18'],[1,'Listo, quedan reservados. ¡Los esperamos!'],[0,'Genial, gracias']];
 const hc=document.getElementById('heroChat');
@@ -438,24 +463,24 @@ const navEl=document.querySelector('nav');addEventListener('scroll',()=>navEl.cl
 const vt=TRABAJOS.reduce((s,t)=>s+(t.m.vistas||0),0);
 document.getElementById('tot').textContent=`${vt>=1000?Math.round(vt/1000).toLocaleString('es-AR')+' mil':vt} vistas en ${TRABAJOS.length} trabajos`;
 const hero=[...TRABAJOS].filter(t=>t.video).sort(byViews).slice(0,4);
-document.getElementById('reels').innerHTML=hero.map((t,i)=>`<button class="rc" data-id="${esc(t.id)}" aria-label="${esc(t.titulo)}, ${esc(t.cliente)}"><img src="${esc(t.poster)}" alt="">${i===0&&!saveData&&!calm?`<video src="${esc(t.video)}" poster="${esc(t.poster)}" autoplay muted loop playsinline></video>`:''}<span class="chip">${t.m.vistas?`<b>${num(t.m.vistas)}</b>`:`<b style="font-size:15px">${esc(TIPOS[t.tipo])}</b>`}<span>${esc(t.corto||t.cliente)}</span></span></button>`).join('');
+document.getElementById('reels').innerHTML=hero.map(t=>`<button class="rc" data-id="${esc(t.id)}" aria-label="${esc(t.titulo)}, ${esc(t.cliente)}"><img src="${esc(t.poster)}" alt=""><span class="chip">${t.m.vistas?`<b>${num(t.m.vistas)}</b>`:`<b style="font-size:15px">${esc(TIPOS[t.tipo])}</b>`}<span>${esc(t.corto||t.cliente)}</span></span></button>`).join('');
 document.getElementById('clients').insertAdjacentHTML('beforeend',CLIENTES.map(c=>`<span class="c">${c.logo?`<img src="media/logos/${esc(c.logo)}.png" alt="${esc(c.n)}" style="--h:${c.h}px" loading="lazy">`:esc(c.n)}</span>`).join(''));
 const planCard=p=>`<div class="p${p.g==='mes'?' hot':''}"><div class="k">${p.g==='mes'?'Mes a mes':'Por única vez'}</div><h3>${esc(p.n)}</h3><p class="for">${esc(p.para)}</p><ul>${p.items.map(i=>`<li>${esc(i)}</li>`).join('')}</ul><a class="btn ${p.g==='mes'?'':'dark'}" href="${wa('Hola GEN J, quiero un presupuesto de '+p.n)}">Pedir presupuesto</a></div>`;
 document.getElementById('plans').innerHTML=PLANES.filter(p=>!p.oculto).map(planCard).join('');
 
-// Filas por categoría, con videos que cargan sólo al verse
+// Trabajos: una categoría por vez, se elige con los botones
 const grid=document.getElementById('grid');
-const cardIO=new IntersectionObserver(es=>{for(const e of es){const c=e.target,t=TRABAJOS.find(x=>x.id===c.dataset.id);if(!t||!t.video||saveData||calm)continue;let v=c.querySelector('video');
-  if(e.isIntersecting){if(!v){v=document.createElement('video');v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute('playsinline','');v.preload='none';v.src=t.video;v.addEventListener('playing',()=>v.classList.add('on'),{once:true});c.insertBefore(v,c.querySelector('.bd'))}v.play().catch(()=>{})}else if(v)v.pause()}},{threshold:.6});
 const byRaw=(a,b)=>(b.m.vistas||0)-(a.m.vistas||0);
 const listOf=k=>TRABAJOS.filter(t=>t.cat===k).sort((a,b)=>(b.top?1:0)-(a.top?1:0)||byRaw(a,b));
 const AR='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg>',AR2='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg>';
 const card=t=>{const[mk,mv]=main(t);return `<button class="w" data-id="${esc(t.id)}" aria-label="${esc(t.titulo)}, ${esc(t.cliente)}">${cover(t)}<span class="bd">${RED[t.red]||''}</span><div class="ov">${mk?`<div class="n">${fmt(mv)}<small>${ML[mk]}</small></div>`:''}<h3>${esc(t.titulo)}</h3><div class="cl">${esc(t.corto||t.cliente)}${t.cuando?' · '+esc(t.cuando):''}</div></div></button>`};
+const tabs=document.getElementById('tabs');let cat='comercios';
+tabs.addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b||b.dataset.k===cat)return;cat=b.dataset.k;render();const n=tabs.querySelector('[aria-pressed=true]');n.focus({preventScroll:true});tabs.scrollTo({left:n.offsetLeft-tabs.offsetLeft-24,behavior:'smooth'})});
 function render(){
-  grid.innerHTML=FILAS.map(f=>{const L=listOf(f.k);if(!L.length)return '';const v=L.reduce((s,t)=>s+(t.m.vistas||0),0);
+  tabs.innerHTML=FILAS.filter(f=>listOf(f.k).length).map(f=>`<button class="tab" data-k="${f.k}" aria-pressed="${f.k===cat}">${esc(f.b)}</button>`).join('');
+  grid.innerHTML=FILAS.filter(f=>f.k===cat).map(f=>{const L=listOf(f.k);if(!L.length)return '';const v=L.reduce((s,t)=>s+(t.m.vistas||0),0);
     return `<div class="fila" data-k="${f.k}"><div class="fh"><h3>${esc(f.t)}</h3><span class="lbl">${L.length} ${L.length===1?'trabajo':'trabajos'}${v>=1000?' · '+num(v)+' vistas':''}</span><div class="ar"><button data-d="-1" aria-label="Anteriores">${AR}</button><button data-d="1" aria-label="Siguientes">${AR2}</button></div></div><div class="track">${L.map(card).join('')}</div></div>`}).join('');
-  grid.querySelectorAll('.w').forEach(c=>cardIO.observe(c));
-  fitArrows();
+  fitArrows();elegir();
 }
 function fitArrows(){grid.querySelectorAll('.fila').forEach(f=>{const tr=f.querySelector('.track');f.querySelector('.ar').hidden=tr.scrollWidth<=tr.clientWidth+4})}
 const fitRO=new ResizeObserver(fitArrows);fitRO.observe(grid);
@@ -482,13 +507,13 @@ const slideIO=new IntersectionObserver(es=>{for(const e of es){const s=e.target,
 function openV(id,list){
   VL=list||[...TRABAJOS].sort(byRaw);slideIO.disconnect();vs.innerHTML=VL.map(slide).join('');
   const i=Math.max(0,VL.findIndex(t=>t.id===id));
-  vw.classList.add('open');document.body.style.overflow='hidden';setSnd();
+  vw.classList.add('open');elegir();document.body.style.overflow='hidden';setSnd();
   vs.children[i].scrollIntoView({behavior:'instant',block:'start'});
   [...vs.children].forEach(s=>slideIO.observe(s));
   hint.style.opacity=VL.length>1?1:0;setTimeout(()=>hint.style.opacity=0,2600);
   document.getElementById('vx').focus();
 }
-function closeV(){vw.classList.remove('open');document.body.style.overflow='';slideIO.disconnect();vs.querySelectorAll('video').forEach(v=>{v.pause();v.removeAttribute('src');v.load()});vs.innerHTML='';history.replaceState(null,'',location.pathname+location.search)}
+function closeV(){vw.classList.remove('open');document.body.style.overflow='';slideIO.disconnect();vs.querySelectorAll('video').forEach(v=>{v.pause();v.removeAttribute('src');v.load()});vs.innerHTML='';history.replaceState(null,'',location.pathname+location.search);elegir()}
 const go=d=>{const s=vs.children[cur+d];if(s)s.scrollIntoView({behavior:'smooth',block:'start'})};
 document.getElementById('reels').addEventListener('click',e=>{const c=e.target.closest('.rc');if(c)openV(c.dataset.id,[...TRABAJOS].sort(byViews))});
 document.getElementById('vx').onclick=closeV;
