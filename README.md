@@ -1,6 +1,6 @@
-# GENJ — portfolio
+# GEN J — portfolio
 
-Web estática (un solo `index.html`, sin build) con los trabajos de GENJ: reels, webs y cursos, con sus métricas.
+Web estática (un solo `index.html`, sin build) con los trabajos de GEN J: reels, webs y cursos, con sus métricas.
 
 ## Cómo agregar o editar un trabajo
 
